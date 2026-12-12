@@ -5,9 +5,9 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 11 December 2026*
+*Last updated: 12 December 2026*
 
-Fruit Dungeon is a game for Android phones, made by Mārcis Čaupjonoks
+Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
 how purchases work, and the choices you have.
 
@@ -21,10 +21,11 @@ in the game's code). All of it stays **on your phone**. The game has no
 accounts, asks for no name or email, and has no server of its own: I
 never receive any of it, unless you send me a problem report (below).
 
-Uninstalling the game, or clearing its data in Android's settings,
-deletes all of it. If Android's backup is on, your phone may include the
-game's data in its backup to your Google account, like any other app's.
-That backup is between you and Google.
+Uninstalling the game (or, on Android, clearing its data in the phone's
+settings) deletes all of it. If your phone's backup is on (Android's, to
+your Google account; an iPhone's, to iCloud), it may include the game's
+data, like any other app's. That backup is between you and Google or
+Apple.
 
 ## Ads
 
@@ -37,7 +38,10 @@ prevent fraud, Google's ad software inside the game collects the
 following and shares it with Google, encrypted in transit:
 
 - your **IP address**, from which an approximate location can be guessed;
-- **device identifiers**: your phone's advertising ID and app set ID;
+- **device identifiers**: on Android, your phone's advertising ID and
+  app set ID; on an iPhone, its identifier for vendors (the game never
+  asks to track you across other companies' apps, so Google's software
+  doesn't get the iPhone's advertising identifier);
 - **how you interact** with the ads and the game (for example, that an
   ad was shown and watched);
 - **diagnostic information**: crashes and how the ads perform.
@@ -52,11 +56,12 @@ doesn't start Google's ad software.
 ## Purchases
 
 The game sells packs (the Supporter Pack: no ads, and things for every
-fruit to wear). They're bought through **Google Play**: Google handles the
-payment, under its own terms and privacy policy, and I never see your
-payment details. The game only learns from Google Play which packs your
-account owns, and remembers that on your phone. Everything in the game
-can be played without buying anything.
+fruit to wear). On Android, they're bought through **Google Play**:
+Google handles the payment, under its own terms and privacy policy, and
+I never see your payment details. The game only learns from Google Play
+which packs your account owns, and remembers that on your phone. On an
+iPhone, the packs aren't sold yet. Everything in the game can be played
+without buying anything.
 
 ## Your choices
 
@@ -64,9 +69,11 @@ can be played without buying anything.
   asks for your consent the first time, before any ad is loaded. To
   change your answer later, open **Settings → Privacy options** in the
   game.
-- **Everywhere,** you can reset or delete your advertising ID, or ask
+- **On Android,** you can reset or delete your advertising ID, or ask
   for ads that aren't personalized, in your phone's settings (on most
   phones: Settings → Google → Ads, or Settings → Privacy → Ads).
+- **On an iPhone,** the game never asks to track you, so its ads can't
+  use your advertising identifier.
 - **Not watching ads** is always fine: the revive is the only thing an
   ad gives.
 
@@ -82,16 +89,19 @@ game.
 
 ## Rating the game
 
-Now and then, after a won run, Google Play may show its own small card
-to rate the game; **Settings → Rate the game** opens the game's page on
-Google Play instead. Either way, the stars and words you give go to
-**Google Play**, as your review of the game (public, under your Google
-account, as with any review), under Google's privacy policy. The game
-itself never sees them, nor whether you rated it.
+On Android, now and then after a won run, Google Play may show its own
+small card to rate the game; **Settings → Rate the game** opens the
+game's page on Google Play instead. Either way, the stars and words you
+give go to **Google Play**, as your review of the game (public, under
+your Google account, as with any review), under Google's privacy policy.
+On an iPhone, **Settings → Rate the game** opens the game's page on the
+**App Store**, and what you write there goes to Apple, under Apple's
+privacy policy. The game itself never sees your rating, nor whether you
+rated it.
 
 ## Google Play Games
 
-If you sign in to **Google Play Games**, the game tells it which
+On Android, if you sign in to **Google Play Games**, the game tells it which
 achievements you've earned, how many daily runs you've won in a row and
 how deep you've dived in the Deep, so they show on your Play Games
 profile and its leaderboards. Play Games is run by Google, under
@@ -100,7 +110,7 @@ Play Games app. Without signing in, nothing is sent to it.
 
 ## The daily reminder
 
-If you turn it on (it's off until you do), the game asks your phone to
+On Android, if you turn it on (it's off until you do), the game asks your phone to
 show a notification when each day's daily run is out. The reminders are
 planned on your phone, from the date alone: nothing is sent anywhere, and
 nobody else learns that you turned them on. Turn them off in **Settings →
