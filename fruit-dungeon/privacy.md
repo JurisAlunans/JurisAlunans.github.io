@@ -5,11 +5,11 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 12 December 2026*
+*Last updated: 17 December 2026*
 
 Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
-how purchases work, and the choices you have.
+how purchases work, what Rivals online sends, and the choices you have.
 
 ## What the game keeps: on your phone only
 
@@ -18,8 +18,9 @@ The game remembers your run in progress, your settings, your records
 you've found), your achievements, which packs you bought, and a short
 note of the last errors in the game, if any (what went wrong, and where
 in the game's code). All of it stays **on your phone**. The game has no
-accounts, asks for no name or email, and has no server of its own: I
-never receive any of it, unless you send me a problem report (below).
+accounts and asks for no name or email: I never receive any of it,
+unless you send me a problem report (below). Its only server is for
+Rivals online, and what goes there is said below.
 
 Uninstalling the game (or, on Android, clearing its data in the phone's
 settings) deletes all of it. If your phone's backup is on (Android's, to
@@ -108,6 +109,44 @@ profile and its leaderboards. Play Games is run by Google, under
 Google's privacy policy; you can turn it off, or delete its data, in the
 Play Games app. Without signing in, nothing is sent to it.
 
+## Rivals online
+
+In Rivals, your fruit meets other players' fruits as they stood when
+they got that far, and they meet yours. For that, while **Rivals
+online** is on (it is, unless you turn it off), the game sends to its
+server, after each bout in Rivals:
+
+- your fruit's **build** as it came to that bout: which fruit, its level,
+  its fighting numbers, upgrades, relics and allies, where each stands,
+  and what it wears;
+- **the bout**: which round of the run, the rival's fruit, how it ended,
+  and which version of the game you have;
+- **your player number**: a random number the game made on your phone,
+  so that your own builds are never your rivals, and so the game can
+  tell you how they did against others.
+
+Nothing else: no name, no email, no account, nothing about your phone.
+Each time you open Rivals, the game asks the server for a few other
+players' builds to meet, with the same player number. Players who meet
+your build see it, what it wears, and a made-up name of two words (like
+"Mossy Badger") that the game makes from your player number; never the
+number itself.
+
+The server runs on **Cloudflare** (Workers and D1), which runs it for me
+under its own privacy policy: <https://www.cloudflare.com/privacypolicy/>.
+Like any server, it sees your IP address to answer the game; I don't
+keep it. Your builds are kept for 120 days; the bouts for 400 days, to
+see which fruits win too often (once your builds are gone, nothing ties
+those bouts to you); the count of how your builds did, while you keep
+playing.
+
+Turn it off in **Settings → Rivals online**: the game sends nothing more,
+asks the server to delete your builds and your count, and forgets your
+player number (turned on again, you start anew, with a new one). Rivals
+then plays against the game's own rivals only. Uninstalling the game
+without turning it off leaves your builds on the server until they're
+deleted, 120 days later.
+
 ## The daily reminder
 
 On Android, if you turn it on (it's off until you do), the game asks your phone to
@@ -119,8 +158,8 @@ Daily reminder**, or in your phone's notification settings.
 ## Children
 
 The game is not meant for children under 13, and I don't knowingly
-collect anything from them. The game itself collects nothing (see
-above).
+collect anything from them. Apart from Rivals online's builds and bouts,
+under a random number (see above), the game itself collects nothing.
 
 ## Changes
 
