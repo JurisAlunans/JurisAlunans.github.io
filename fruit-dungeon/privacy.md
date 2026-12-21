@@ -5,7 +5,7 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 17 December 2026*
+*Last updated: 21 December 2026*
 
 Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
@@ -103,8 +103,9 @@ rated it.
 ## Google Play Games
 
 On Android, if you sign in to **Google Play Games**, the game tells it which
-achievements you've earned, how many daily runs you've won in a row and
-how deep you've dived in the Deep, so they show on your Play Games
+achievements you've earned, how many daily runs you've won in a row,
+how deep you've dived in the Deep and how many ribbons you've won in
+Rivals, so they show on your Play Games
 profile and its leaderboards. Play Games is run by Google, under
 Google's privacy policy; you can turn it off, or delete its data, in the
 Play Games app. Without signing in, nothing is sent to it.
