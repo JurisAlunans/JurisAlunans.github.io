@@ -22,7 +22,9 @@ The stores and AdMob point at these. Keep them where they are.
   screenshots' captions (`shots.yml`), the twelve fruits (`fruits.yml`),
   the eight dungeons (`dungeons.yml`) and the other ways to play
   (`modes.yml`). They come from the game and its store listing: each file
-  says where.
+  says where. Its last card, **Help and contact**, shows the email: the
+  home page is the App Store's Support URL, and Apple wants a way to reach
+  you there.
 - `fruit-dungeon/privacy.md`, `fruit-dungeon/delete-data.md`: the policy and
   the deletion page, in Markdown (below).
 - `_config.yml`: the site's name and description, the contact email, and
