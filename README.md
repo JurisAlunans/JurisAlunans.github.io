@@ -2,7 +2,8 @@
 
 Fruit Dungeon's website, published by GitHub Pages at
 <https://jurisalunans.github.io/>: the game's home page, its privacy
-policy, how to delete your data, and `app-ads.txt`. GitHub Pages builds it
+policy, how to delete your data, the page challenge links open, and
+`app-ads.txt`. GitHub Pages builds it
 with Jekyll from `main` by itself, a minute or so after every push.
 
 ## Addresses that must not move
@@ -14,6 +15,7 @@ The stores and AdMob point at these. Keep them where they are.
 | `/fruit-dungeon/privacy/` | the privacy policy | Google Play, the App Store, the game (Settings) |
 | `/fruit-dungeon/delete-data/` | how to delete your data | Google Play's Data safety form |
 | `/app-ads.txt` | AdMob's line | advertisers, at the root of the domain |
+| `/fruit-dungeon/challenge/` | what a challenge link opens | every challenge and answer players send (the game's `ChallengeCode.page`): links already sent can't change |
 | `/` | the home page | the store pages (website, support and marketing URL) |
 
 ## What's where
@@ -38,6 +40,17 @@ The stores and AdMob point at these. Keep them where they are.
 - `assets/art/`, `assets/shots/`, `assets/img/`, `assets/fonts/`: the game's
   art, screenshots, icons and fonts, exported from the game (below).
   `assets/img/badges/` holds the official store badges, unaltered.
+- `fruit-dungeon/challenge.html` and `assets/js/challenge.js`: what a
+  challenge link opens (`/fruit-dungeon/challenge/#<code>`). The code after
+  the `#` is the whole challenge, packed by the game
+  (`lib/challenges/challenge_code.dart`), and never reaches the server. The
+  script reads which fruit it carries and its level, for the picture and
+  the words, checks the code isn't cut short, and opens the game: an
+  `intent://` link on Android (Google Play if the game isn't there), the
+  game's own `fruitdungeon://open/challenge?c=<code>` on an iPhone, nothing
+  on a computer. "Copy the link" is for pasting it in the game. If the game
+  ever changes how it packs a challenge (its `format` byte), the page stays
+  with its plain words until the script learns the new one.
 - `404.html`: the page for a wrong address. `fruit-dungeon/index.html`
   sends `/fruit-dungeon/` to the home page.
 

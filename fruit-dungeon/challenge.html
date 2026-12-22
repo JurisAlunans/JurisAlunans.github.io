@@ -1,0 +1,43 @@
+---
+layout: base
+title: "Fruit Dungeon: a challenge"
+description: >-
+  A friend's fruit is waiting for yours. Open the challenge in Fruit Dungeon,
+  and pick one of your winning fruits to take it on.
+permalink: /fruit-dungeon/challenge/
+noindex: true
+---
+{%- comment -%}
+  What a challenge link opens (the game makes them: its
+  lib/challenges/challenge_code.dart). Everything after the # is the
+  challenge itself, so it never reaches the website. challenge.js reads
+  which fruit it carries, for the picture and the words, and opens the game
+  with it. Without the script, the page says how to paste the link in.
+{%- endcomment -%}
+<section class="challenge" data-play="{{ site.play_store_url }}">
+  <div class="challenge-card">
+    <div class="challenge-faces">
+      <img data-challenge="fruit" src="/assets/art/fruits/apple.svg" alt="" width="128" height="128">
+      <span class="challenge-vs" aria-hidden="true">vs</span>
+      <span class="challenge-yours" aria-hidden="true">?</span>
+    </div>
+    <p class="eyebrow" data-challenge="kind">A challenge</p>
+    <h1 data-challenge="title">A friend's fruit is waiting for yours</h1>
+    <p data-challenge="text">Open it in Fruit Dungeon, and pick one of your winning fruits to take it on.</p>
+    <div class="challenge-actions">
+      <a class="button" data-challenge="open" href="#" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+        Open in Fruit Dungeon
+      </a>
+      <button class="button quiet" type="button" data-challenge="copy" hidden>Copy the link</button>
+    </div>
+    <p class="challenge-hint" data-challenge="hint">In the game: Challenges, in the lobby, then Paste a link.</p>
+  </div>
+  <div class="challenge-get">
+    <h2>New to Fruit Dungeon?</h2>
+    <p data-challenge="get">It's free. Get it, then open this link again.</p>
+    {% include stores.html %}
+  </div>
+  <p class="challenge-note" data-challenge="note">The challenge is in the link itself, after its <code>#</code>, which a browser keeps to itself: no server ever sees it, this website's included.</p>
+</section>
+<script src="/assets/js/challenge.js?v={{ site.time | date: '%s' }}" defer></script>

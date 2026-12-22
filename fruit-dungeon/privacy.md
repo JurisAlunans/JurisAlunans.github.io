@@ -5,11 +5,12 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 21 December 2026*
+*Last updated: 22 December 2026*
 
 Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
-how purchases work, what Rivals online sends, and the choices you have.
+how purchases work, what Rivals online sends, what a challenge link
+holds, and the choices you have.
 
 ## What the game keeps: on your phone only
 
@@ -147,6 +148,28 @@ player number (turned on again, you start anew, with a new one). Rivals
 then plays against the game's own rivals only. Uninstalling the game
 without turning it off leaves your builds on the server until they're
 deleted, 120 days later.
+
+## Challenging a friend
+
+When you challenge a friend, or send them your answer to theirs, the game
+makes a link and opens your phone's share menu with it: you choose who
+gets it, and how (a chat, an email). The link holds:
+
+- your fruit's **build**: which fruit, its level, its fighting numbers,
+  upgrades, relics and allies, where each stands, and what it wears;
+- where it won, which version of the game you have, and, in an answer,
+  how the bout ended;
+- a **random number** the game made on your phone, from which it makes
+  the made-up name of two words (like "Mossy Badger") your friends see
+  your challenges under. It isn't Rivals online's player number, so the
+  two names differ.
+
+No server keeps any of it: everything is in the link itself, after its
+`#`. The link opens a page on this website, which hands it to the game;
+a browser never sends what's after a `#` to a website, so the page
+doesn't see it either. Whoever gets the link, and anyone they pass it
+on to, can see what it holds. The challenges you sent and received, and
+your last ten winning fruits, stay on your phone.
 
 ## The daily reminder
 

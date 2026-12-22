@@ -91,6 +91,11 @@ svg {
   max-width: 100%;
 }
 
+/* Hidden means hidden, whatever display a class gives (a .button's flex). */
+[hidden] {
+  display: none !important;
+}
+
 a {
   color: var(--gold);
   text-decoration-thickness: 0.08em;
@@ -1617,6 +1622,114 @@ p {
   max-width: 30rem;
   margin: 0 auto 24px;
   color: var(--muted);
+}
+
+/* ------------------------------------------------------------- challenge */
+
+/* What a challenge link opens (fruit-dungeon/challenge.html): the friend's
+   fruit against yours, the way into the game, and the stores. */
+.challenge {
+  display: grid;
+  justify-items: center;
+  gap: 32px;
+  padding: clamp(32px, 7vw, 64px) var(--gutter) 64px;
+  text-align: center;
+}
+
+.challenge-card {
+  width: min(100%, 36rem);
+  padding: 28px clamp(18px, 5vw, 40px) 30px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow), inset 0 0 0 1px var(--outline);
+}
+
+.challenge-faces {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 28px);
+  margin-bottom: 18px;
+}
+
+.challenge-faces img,
+.challenge-yours {
+  width: clamp(92px, 26vw, 128px);
+  height: clamp(92px, 26vw, 128px);
+}
+
+.challenge-faces img {
+  filter: drop-shadow(0 12px 10px rgb(0 0 0 / 0.45));
+}
+
+.challenge-vs {
+  color: var(--gold);
+  font-family: var(--title);
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+/* Yours: whichever of your winning fruits you pick. */
+.challenge-yours {
+  display: grid;
+  place-items: center;
+  border: 3px dashed var(--rim);
+  border-radius: 50%;
+  color: var(--muted);
+  font-family: var(--title);
+  font-weight: 600;
+  font-size: 2.6rem;
+}
+
+.challenge h1 {
+  font-size: clamp(1.7rem, 5vw, 2.4rem);
+}
+
+.challenge-card > p:not(.eyebrow) {
+  max-width: 28rem;
+  margin: 0 auto 22px;
+  color: var(--muted);
+}
+
+.challenge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.challenge-actions .button {
+  padding: 12px 22px;
+  font-size: 1.1rem;
+}
+
+.challenge-card > p.challenge-hint {
+  margin: 18px auto 0;
+  font-size: 0.95rem;
+}
+
+.challenge-hint:empty {
+  display: none;
+}
+
+.challenge-get h2 {
+  font-size: 1.4rem;
+  margin-bottom: 4px;
+}
+
+.challenge-get p {
+  color: var(--muted);
+}
+
+.challenge-get .stores {
+  justify-content: center;
+}
+
+.challenge-note {
+  max-width: 32rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 /* ---------------------------------------------------------- reduced motion */
