@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f7c84"/>
+      <stop offset="0.55" stop-color="#173b4a"/>
+      <stop offset="1" stop-color="#070d14"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="4" width="72" height="92" rx="20" fill="url(#shaft)" stroke="#0a141c" stroke-width="4.5"/>
+  <path d="M22 14 C21 30 21 44 22 56" fill="none" stroke="#7fe3dc" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M50.0 4.0 C50.0 6.0 47.5 12.6 50.0 16.0 C52.5 19.4 61.8 21.6 64.9 24.4 C68.0 27.2 69.6 30.0 68.5 32.8 C67.4 35.6 62.6 38.4 58.1 41.2 C53.6 44.0 46.0 46.8 41.6 49.6 C37.1 52.4 32.5 55.2 31.4 58.0 C30.4 60.8 32.2 63.6 35.3 66.4 C38.5 69.2 47.9 71.9 50.3 74.8 C52.8 77.7 50.1 82.5 50.0 84.0" fill="none" stroke="#0a141c" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M50.0 4.0 C50.0 6.0 47.5 12.6 50.0 16.0 C52.5 19.4 61.8 21.6 64.9 24.4 C68.0 27.2 69.6 30.0 68.5 32.8 C67.4 35.6 62.6 38.4 58.1 41.2 C53.6 44.0 46.0 46.8 41.6 49.6 C37.1 52.4 32.5 55.2 31.4 58.0 C30.4 60.8 32.2 63.6 35.3 66.4 C38.5 69.2 47.9 71.9 50.3 74.8 C52.8 77.7 50.1 82.5 50.0 84.0" fill="none" stroke="#4fd0c8" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 3.2"/>
+  <circle cx="50.0" cy="16.0" r="5.2" fill="#a27650" stroke="#4a2e18" stroke-width="2"/>
+  <circle cx="64.9" cy="24.4" r="5.2" fill="#a8e2fa" stroke="#2a6f96" stroke-width="2"/>
+  <circle cx="68.5" cy="32.8" r="5.2" fill="#7fd36b" stroke="#2f6b1e" stroke-width="2"/>
+  <circle cx="58.1" cy="41.2" r="5.2" fill="#c9a23c" stroke="#5a4310" stroke-width="2"/>
+  <circle cx="41.6" cy="49.6" r="5.2" fill="#c04c74" stroke="#4a0f26" stroke-width="2"/>
+  <circle cx="31.4" cy="58.0" r="5.2" fill="#5fe0d6" stroke="#14625c" stroke-width="2"/>
+  <circle cx="35.3" cy="66.4" r="5.2" fill="#8c9bb0" stroke="#2e3a4e" stroke-width="2"/>
+  <circle cx="50.3" cy="74.8" r="5.2" fill="#fff1a8" stroke="#8a6510" stroke-width="2"/>
+  <path d="M38 80 L50 93 L62 80 Z" fill="#4fd0c8" stroke="#0a141c" stroke-width="3" stroke-linejoin="round"/>
+</svg>

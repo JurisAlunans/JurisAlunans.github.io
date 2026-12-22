@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="gold" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.5" stop-color="#ffcb3d"/>
+      <stop offset="1" stop-color="#c98a12"/>
+    </radialGradient>
+    <linearGradient id="twigs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8875a"/>
+      <stop offset="1" stop-color="#5a3a1a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="58" rx="40" ry="10" fill="#3a2410"/>
+  <ellipse cx="50" cy="40" rx="19" ry="24" fill="url(#gold)" stroke="#6b4508" stroke-width="5"/>
+  <ellipse cx="42" cy="30" rx="4.5" ry="8" transform="rotate(20 42 30)" fill="#fff" opacity="0.65"/>
+  <ellipse cx="24" cy="58" rx="8" ry="3.5" transform="rotate(-15 24 58)" fill="url(#gold)" stroke="#6b4508" stroke-width="2.5"/>
+  <ellipse cx="76" cy="58" rx="8" ry="3.5" transform="rotate(15 76 58)" fill="url(#gold)" stroke="#6b4508" stroke-width="2.5"/>
+  <path d="M8 58 C10 82 30 92 50 92 C70 92 90 82 92 58 C80 66 20 66 8 58 Z" fill="url(#twigs)" stroke="#3a2410" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M14 68 C30 76 60 78 84 66 M20 80 C40 86 62 86 80 78 M4 60 L14 64 M96 60 L86 64 M10 54 L18 60 M90 54 L82 60" fill="none" stroke="#3a2410" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 72 C34 78 52 79 70 74" fill="none" stroke="#e0b07a" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M78 10 Q79.6 16.4 86 18 Q79.6 19.6 78 26 Q76.4 19.6 70 18 Q76.4 16.4 78 10 Z" fill="#fffbe6" stroke="#8a5a00" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

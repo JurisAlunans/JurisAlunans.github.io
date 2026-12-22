@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d0925a"/>
+      <stop offset="1" stop-color="#8a5228"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.5" stop-color="#f6c443"/>
+      <stop offset="1" stop-color="#c0841a"/>
+    </linearGradient>
+  </defs>
+  <rect x="11" y="47" width="78" height="42" rx="5" fill="url(#wood)" stroke="#3f2414" stroke-width="5"/>
+  <path d="M11 49 L11 35 C11 21 25 13 50 13 C75 13 89 21 89 35 L89 49 Z" fill="url(#wood)" stroke="#3f2414" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M17 24 Q30 18 44 17" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
+  <path d="M24 17 L24 89 L33 89 L33 15 Z" fill="url(#gold)" stroke="#6b4508" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M67 15 L67 89 L76 89 L76 17 Z" fill="url(#gold)" stroke="#6b4508" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="8" y="43" width="84" height="9" rx="3" fill="url(#gold)" stroke="#6b4508" stroke-width="3.5"/>
+  <rect x="40" y="38" width="20" height="23" rx="4" fill="url(#gold)" stroke="#6b4508" stroke-width="3.5"/>
+  <circle cx="50" cy="47" r="3.2" fill="#3f2414"/>
+  <path d="M50 48 L50 55" fill="none" stroke="#3f2414" stroke-width="3" stroke-linecap="round"/>
+</svg>

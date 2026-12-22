@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="flesh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f6e6b4"/>
+      <stop offset="1" stop-color="#c9a45a"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e86a6a"/>
+      <stop offset="0.5" stop-color="#b52a3a"/>
+      <stop offset="1" stop-color="#6e1424"/>
+    </radialGradient>
+  </defs>
+  <path d="M10 46 Q5 39 10 32 Q15 25 10 18" fill="none" stroke="#8bc34a" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M20 40 Q16 34 20 28" fill="none" stroke="#8bc34a" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(-10 50 52)">
+    <path d="M50 18 Q49 10 54 3" fill="none" stroke="#3f2414" stroke-width="6" stroke-linecap="round"/>
+    <path d="M30 30 C44 36 44 44 38 52 C44 58 44 68 30 74 L70 74 C56 68 56 58 62 52 C56 44 56 36 70 30 Z" fill="url(#flesh)" stroke="#4a2a10" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="46" cy="50" rx="2.6" ry="4.2" transform="rotate(-15 46 50)" fill="#3f2414"/>
+    <ellipse cx="54" cy="50" rx="2.6" ry="4.2" transform="rotate(15 54 50)" fill="#3f2414"/>
+    <ellipse cx="53" cy="64" rx="4" ry="3" fill="#8a9a3a"/>
+    <path d="M28 14 C38 8 62 8 72 14 C77 19 76 27 70 31 L30 31 C24 27 23 19 28 14 Z" fill="url(#skin)" stroke="#4a0e18" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M30 73 L70 73 C76 77 76 85 71 89 C62 95 38 95 29 89 C24 85 24 77 30 73 Z" fill="url(#skin)" stroke="#4a0e18" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="38" cy="18" rx="5" ry="2.5" transform="rotate(-15 38 18)" fill="#fff" opacity="0.45"/>
+    <ellipse cx="62" cy="22" rx="5" ry="3.5" fill="#6e7a24" opacity="0.85"/>
+    <ellipse cx="40" cy="84" rx="5" ry="3" fill="#6e7a24" opacity="0.85"/>
+  </g>
+  <path d="M80 62 C80 69 86 73 86 78 A6 6 0 0 1 74 78 C74 73 80 69 80 62 Z" fill="#8bc34a" stroke="#2f4f12" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="78" cy="76" r="1.8" fill="#e6ffc4"/>
+  <ellipse cx="80" cy="15" rx="7" ry="4.5" transform="rotate(-30 80 15)" fill="#e6f4ff" stroke="#2b1d2e" stroke-width="2.5"/>
+  <ellipse cx="91" cy="15" rx="7" ry="4.5" transform="rotate(30 91 15)" fill="#e6f4ff" stroke="#2b1d2e" stroke-width="2.5"/>
+  <ellipse cx="85" cy="24" rx="6" ry="5" fill="#3a3046" stroke="#2b1d2e" stroke-width="2.5"/>
+  <circle cx="82.5" cy="23" r="1.8" fill="#e5484d"/>
+</svg>

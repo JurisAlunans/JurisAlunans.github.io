@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -30 52 34">
+  <defs>
+    <linearGradient id="look-paper-hat-sheet" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fbf8ef"/>
+      <stop offset="0.6" stop-color="#ebe5d3"/>
+      <stop offset="1" stop-color="#cfc6ad"/>
+    </linearGradient>
+  </defs>
+  <g transform="scale(1.35)">
+    <path d="M-14 -3 L0.6 -20 L14 -3 Z" fill="url(#look-paper-hat-sheet)" stroke="#4a4436" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0.6 -20 L3 -3 L14 -3 Z" fill="#b8ae92" opacity="0.45"/>
+    <path d="M-5.5 -11 L4.5 -11" stroke="#2b2b2b" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M-7.5 -8 L-1 -8 M1 -8 L7 -8" stroke="#6d6758" stroke-width="0.8" stroke-linecap="round"/>
+    <path d="M-3 -14 L3.2 -14" stroke="#6d6758" stroke-width="0.8" stroke-linecap="round"/>
+    <rect x="-1.6" y="-17.4" width="3.6" height="2.2" rx="0.4" fill="#9fb7c9" stroke="#4a4436" stroke-width="0.5"/>
+    <path d="M-15.5 -6 L15.5 -6 L15 -0.6 L-15 -0.6 Z" fill="#f4efe0" stroke="#4a4436" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-12 -3.3 L-5 -3.3 M-3 -3.3 L5 -3.3 M7 -3.3 L12 -3.3" stroke="#8a8371" stroke-width="0.8" stroke-linecap="round"/>
+    <path d="M-9 -7.5 L-3 -15" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

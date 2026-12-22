@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes bob{from{transform:translateY(calc(var(--a) * -1px))}to{transform:translateY(calc(var(--a) * 1px))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <radialGradient id="body" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e6f8ff"/>
+      <stop offset="0.5" stop-color="#8fd0f0"/>
+      <stop offset="1" stop-color="#4a92bd"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="50" cy="91" rx="26" ry="5" fill="#000" opacity="0.25"/>
+  <g class="mv sway" style="transform-origin:50px 60px;--a:9;animation-name:sway;animation-duration:0.262s;animation-delay:-0.284s"><g>
+    <g fill="#eaf8ff" stroke="#2b6a92" stroke-width="2" stroke-linejoin="round">
+      <path d="M38 52 L16 40 L36 58 Z"/>
+      <path d="M36 64 L12 68 L38 70 Z"/>
+      <path d="M42 74 L28 90 L47 77 Z"/>
+      <path d="M62 52 L84 40 L64 58 Z"/>
+      <path d="M64 64 L88 68 L62 70 Z"/>
+      <path d="M58 74 L72 90 L53 77 Z"/>
+    </g>
+  </g></g>
+  <g class="mv bob" style="transform-origin:0px 0px;--a:1.5;animation-name:bob;animation-duration:0.449s;animation-delay:-0.486s"><g>
+    <circle cx="50" cy="61" r="20" fill="url(#body)" stroke="#24577a" stroke-width="3"/>
+    <path d="M40 47 L43 52 M50 43 L50 48 M60 47 L57 52" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+    <ellipse cx="41" cy="53" rx="4" ry="5.5" transform="rotate(35 41 53)" fill="#fff" opacity="0.4"/>
+    <g transform="translate(47 63)">
+      <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-2.297s"><g>
+        <ellipse cx="-7" cy="0" rx="5" ry="6" fill="#fff" stroke="#24577a" stroke-width="1.8"/>
+        <ellipse cx="7" cy="0" rx="5" ry="6" fill="#fff" stroke="#24577a" stroke-width="1.8"/>
+        <circle cx="-8.5" cy="1" r="2.8" fill="#1f1a26"/>
+        <circle cx="5.5" cy="1" r="2.8" fill="#1f1a26"/>
+      </g></g>
+      <path d="M-3 10 Q0 8.5 3 10" fill="none" stroke="#24577a" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g></g>
+</svg>

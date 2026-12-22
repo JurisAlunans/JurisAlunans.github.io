@@ -1,0 +1,14 @@
+{
+  "name": "site-tools",
+  "private": true,
+  "type": "module",
+  "description": "Exports the game's art, screenshots and fonts for the website (see README.md).",
+  "scripts": {
+    "export": "node export_art.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.8",
+    "sharp": "^0.34.5",
+    "subset-font": "^2.4.0"
+  }
+}

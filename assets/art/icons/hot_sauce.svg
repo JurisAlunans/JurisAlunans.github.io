@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sauce" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a7a"/>
+      <stop offset="0.45" stop-color="#e3302a"/>
+      <stop offset="1" stop-color="#8a0e10"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd23f"/>
+      <stop offset="1" stop-color="#ff6a2c"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="4" width="20" height="13" rx="3" fill="#3d9a47" stroke="#1a4a24" stroke-width="4"/>
+  <rect x="42" y="16" width="16" height="20" fill="url(#sauce)" stroke="#4a0608" stroke-width="4.5"/>
+  <path d="M42 34 C30 40 27 49 27 58 L27 88 C27 92 30 94 34 94 L66 94 C70 94 73 92 73 88 L73 58 C73 49 70 40 58 34 Z" fill="url(#sauce)" stroke="#4a0608" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="31" y="58" width="38" height="27" rx="4" fill="#fff1d0" stroke="#4a0608" stroke-width="3.5"/>
+  <path d="M50 61 C54 67 60 70 59 76 C58 81 54 83 50 83 C46 83 42 81 41 76 C41 72 44 70 45 66 C47 69 48 70 49 70 C48 67 48 64 50 61 Z" fill="url(#flame)" stroke="#8a1e0a" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M33 46 L32 54 M33 88 L33 90" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+</svg>

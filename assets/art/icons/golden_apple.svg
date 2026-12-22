@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="gold" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fff8c4"/>
+      <stop offset="0.45" stop-color="#ffcf3f"/>
+      <stop offset="1" stop-color="#b5760c"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9be67f"/>
+      <stop offset="1" stop-color="#3d9a47"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-7.5 -10) scale(1.15)">
+    <path d="M50 35 C41 27 18 28 17 53 C16 75 32 90 44 88.5 C47 88 53 88 56 88.5 C68 90 84 75 83 53 C82 28 59 27 50 35 Z" fill="url(#gold)" stroke="#6b4508" stroke-width="4.5" stroke-linejoin="round"/>
+    <ellipse cx="31" cy="46" rx="6" ry="9.5" transform="rotate(28 31 46)" fill="#fff" opacity="0.5"/>
+    <circle cx="28.5" cy="41.5" r="2.6" fill="#fff"/>
+    <path d="M50 37 Q48.5 27 52.5 18" fill="none" stroke="#3f2414" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M50 37 Q48.5 27 52.5 18" fill="none" stroke="#7a4a2b" stroke-width="3" stroke-linecap="round"/>
+    <path d="M53 25 C57 15 69 12 77 16 C73 25 61 28 53 25 Z" fill="url(#leaf)" stroke="#2a6431" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path d="M82 52 L85 61 L94 64 L85 67 L82 76 L79 67 L70 64 L79 61 Z" fill="#fff" stroke="#6b4508" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

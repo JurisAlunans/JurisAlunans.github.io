@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -22 48 26"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <g transform="scale(1.3)">
+    <path d="M-14 -2 Q0 -7 14 -2" fill="none" stroke="#2f6b2a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-14 -2 Q0 -7 14 -2" fill="none" stroke="#6cc56b" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-9 -3.5 Q-11 -9 -6 -9 Q-6 -5 -9 -3.5 Z" fill="#6cc56b" stroke="#2f6b2a" stroke-width="1"/>
+    <path d="M9 -3.5 Q11 -9 6 -9 Q6 -5 9 -3.5 Z" fill="#6cc56b" stroke="#2f6b2a" stroke-width="1"/>
+    <g transform="translate(-12 -3) scale(0.8)">
+      <circle cx="0" cy="-3.2" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f6c443" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(12 -3) scale(0.8)">
+      <circle cx="0" cy="-3.2" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f6c443" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(-6 -5.2) scale(0.9)">
+      <circle cx="0" cy="-3.2" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f6c443" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+    <g transform="translate(6 -5.2) scale(0.9)">
+      <circle cx="0" cy="-3.2" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f6c443" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+  </g>
+  <g class="mv sway" style="transform-origin:0px -5.2px;--a:8;animation-name:sway;animation-duration:1.963s;animation-delay:-2.827s"><g>
+    <g transform="translate(0 -8.45) scale(1.5)">
+      <circle cx="0" cy="-3.2" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-1.9" cy="2.6" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="-3" cy="-1" r="2" fill="#fff" stroke="#8a8aa0" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="1.8" fill="#f6c443" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+  </g></g>
+</svg>

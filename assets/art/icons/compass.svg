@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="brass" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffe9a0"/>
+      <stop offset="0.5" stop-color="#e0a83a"/>
+      <stop offset="1" stop-color="#94600f"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="10" r="6" fill="none" stroke="#4a3006" stroke-width="7"/>
+  <circle cx="50" cy="10" r="6" fill="none" stroke="#e0a83a" stroke-width="3"/>
+  <circle cx="50" cy="55" r="40" fill="url(#brass)" stroke="#4a3006" stroke-width="5.5"/>
+  <circle cx="50" cy="55" r="30" fill="#fff8e8" stroke="#94600f" stroke-width="3.5"/>
+  <path d="M50 28 L50 33 M50 77 L50 82 M23 55 L28 55 M72 55 L77 55" fill="none" stroke="#94600f" stroke-width="3" stroke-linecap="round"/>
+  <g transform="rotate(30 50 55)">
+    <path d="M50 29 L57 55 L43 55 Z" fill="#e5484d" stroke="#3a2a10" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M50 81 L57 55 L43 55 Z" fill="#cfd3e0" stroke="#3a2a10" stroke-width="2.6" stroke-linejoin="round"/>
+  </g>
+  <circle cx="50" cy="55" r="4.5" fill="#e0a83a" stroke="#3a2a10" stroke-width="2.4"/>
+  <path d="M30 34 Q36 28 44 27" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+</svg>

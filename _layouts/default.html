@@ -1,0 +1,57 @@
+---
+layout: base
+---
+{%- comment -%}
+  A page written in Markdown (the privacy policy, deleting your data): its
+  first heading and its "Last updated" line go in the band at the top, its
+  sections in a list beside it, the rest as it is.
+{%- endcomment -%}
+{%- assign html = content | strip -%}
+{%- assign heading = page.title -%}
+{%- if html contains '</h1>' -%}
+  {%- assign before = html | split: '</h1>' | first -%}
+  {%- assign heading = before | split: '>' | last | strip -%}
+  {%- assign html = html | remove_first: before | remove_first: '</h1>' | strip -%}
+{%- endif -%}
+{%- comment -%} "Fruit Dungeon: privacy policy" says "Privacy policy" under the game's name. {%- endcomment -%}
+{%- assign short = heading -%}
+{%- if heading contains 'Fruit Dungeon: ' -%}
+  {%- assign rest = heading | remove_first: 'Fruit Dungeon: ' -%}
+  {%- assign first = rest | slice: 0 | upcase -%}
+  {%- assign short = rest | slice: 1, 500 | prepend: first -%}
+{%- endif -%}
+{%- assign updated = '' -%}
+{%- assign first_paragraph = html | split: '</p>' | first -%}
+{%- if first_paragraph contains 'Last updated' -%}
+  {%- assign updated = first_paragraph | strip_html | strip -%}
+  {%- assign html = html | remove_first: first_paragraph | remove_first: '</p>' | strip -%}
+{%- endif -%}
+{%- assign chunks = html | split: '<h2 id="' -%}
+<div class="doc-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Fruit Dungeon</a></p>
+    <h1>{{ short }}</h1>
+    {%- if updated != '' %}
+    <p class="updated">{{ updated }}</p>
+    {%- endif %}
+  </div>
+</div>
+<div class="wrap doc-layout{% if chunks.size > 2 %} has-toc{% endif %}">
+  {%- if chunks.size > 2 %}
+  <nav class="toc" aria-label="On this page">
+    <details>
+      <summary>On this page</summary>
+      <ol>
+        {%- for chunk in chunks offset: 1 %}
+        {%- assign id = chunk | split: '"' | first %}
+        {%- assign label = chunk | split: '</h2>' | first | split: '">' | last | strip_html | strip %}
+        <li><a href="#{{ id }}">{{ label }}</a></li>
+        {%- endfor %}
+      </ol>
+    </details>
+  </nav>
+  {%- endif %}
+  <article class="prose">
+{{ html }}
+  </article>
+</div>

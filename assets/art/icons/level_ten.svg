@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="leafy" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#d8ffb0"/>
+      <stop offset="0.6" stop-color="#7ac84a"/>
+      <stop offset="1" stop-color="#3f8a2a"/>
+    </radialGradient>
+  </defs>
+  <path d="M38 62 L26 94 L37 89 L43 97 L52 66 Z M62 62 L74 94 L63 89 L57 97 L48 66 Z" fill="#4f9a2a" stroke="#1f4a1a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M50.0 6.0 L55.7 11.5 L63.0 8.3 L66.5 15.4 L74.4 14.9 L75.3 22.8 L82.9 25.0 L81.0 32.7 L87.4 37.4 L83.0 44.0 L87.4 50.6 L81.0 55.3 L82.9 63.0 L75.3 65.2 L74.4 73.1 L66.5 72.6 L63.0 79.7 L55.7 76.5 L50.0 82.0 L44.3 76.5 L37.0 79.7 L33.5 72.6 L25.6 73.1 L24.7 65.2 L17.1 63.0 L19.0 55.3 L12.6 50.6 L17.0 44.0 L12.6 37.4 L19.0 32.7 L17.1 25.0 L24.7 22.8 L25.6 14.9 L33.5 15.4 L37.0 8.3 L44.3 11.5 Z" fill="#ffd23f" stroke="#8a5a00" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="50" cy="44" r="25" fill="url(#leafy)" stroke="#1f4a1a" stroke-width="4"/>
+  <path d="M37 33 L42 29 L42 58 M58 31 C51 31 50 38 50 44 C50 50 51 57 58 57 C65 57 66 50 66 44 C66 38 65 31 58 31 Z" fill="none" stroke="#1f3a10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 33 L42 29 L42 58 M58 31 C51 31 50 38 50 44 C50 50 51 57 58 57 C65 57 66 50 66 44 C66 38 65 31 58 31 Z" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

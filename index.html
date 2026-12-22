@@ -1,0 +1,234 @@
+---
+layout: base
+title: Fruit Dungeon
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-room" aria-hidden="true"></div>
+  <div class="wrap hero-copy">
+    <p class="eyebrow">A roguelike autobattler, with fruit</p>
+    <h1 id="hero-title">Fruit Dungeon</h1>
+    <p class="tagline">Pick a fruit. Build it. Battle down.</p>
+    <p class="lede">Choose a dungeon and find your way down three floors of branching paths, all the way to the boss. The battles play themselves: your build decides who is still standing.</p>
+    {% include stores.html %}
+    <p class="hero-note"><span>Free to play</span><span>One optional ad</span><span>Plays offline</span></p>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="side party">
+      <img class="fighter back wide-only" src="/assets/art/allies/ginger.svg" alt="" style="--size: 104px; --delay: 0.35s">
+      <img class="fighter" src="/assets/art/fruits/apple.svg" alt="" style="--size: 156px; --delay: 0.15s">
+      <img class="fighter back" src="/assets/art/allies/carrot.svg" alt="" style="--size: 108px; --delay: 0.25s">
+    </div>
+    <div class="side foes">
+      <img class="fighter back" src="/assets/art/monsters/fruit_fly.svg" alt="" style="--size: 96px; --delay: 0.3s">
+      <img class="fighter wide-only" src="/assets/art/monsters/mold.svg" alt="" style="--size: 104px; --delay: 0.4s">
+      <img class="fighter" src="/assets/art/monsters/mold_king.svg" alt="" style="--size: 196px; --delay: 0.2s">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="screenshots" aria-labelledby="screenshots-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">See it in action</span>
+      <h2 id="screenshots-title">A whole dungeon in your pocket</h2>
+      <p>Short runs, made for phones, upright or sideways. Your run is saved after every choice.</p>
+    </div>
+    <div class="gallery-buttons" hidden>
+      <button class="round-button" type="button" data-shots="previous" aria-label="Previous screenshot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="round-button" type="button" data-shots="next" aria-label="Next screenshot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+  <ul class="shots" aria-label="Screenshots">
+    {%- for shot in site.data.shots %}
+    <li>
+      <a class="shot" href="/assets/shots/{{ shot.name }}-1600.webp">
+        <span class="frame"><img src="/assets/shots/{{ shot.name }}-800.webp" srcset="/assets/shots/{{ shot.name }}-800.webp 800w, /assets/shots/{{ shot.name }}-1600.webp 1600w" sizes="(min-width: 940px) 760px, 82vw" width="1600" height="758" alt="{{ shot.alt | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}></span>
+        <span class="caption"><strong>{{ shot.bold }}</strong> {{ shot.rest }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+  <dialog class="lightbox" aria-label="Screenshot">
+    <img alt="">
+    <p></p>
+    <button class="round-button" type="button" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </dialog>
+</section>
+
+<section class="section tinted" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">How a run goes</span>
+      <h2 id="how-title">From the first fight to the boss</h2>
+      <p>Every run is a new map, new upgrades and new choices. Lose, and your fruit still grows for the next one.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <img src="/assets/art/fruits/apple.svg" alt="">
+          <img class="small" src="/assets/art/fruits/orange.svg" alt="">
+          <img class="small" src="/assets/art/fruits/pear.svg" alt="">
+        </div>
+        <h3>Pick a fruit</h3>
+        <p>Twelve fruits, each with a trick of its own. Pick one, and choose the dungeon to take it down.</p>
+      </li>
+      <li class="step">
+        <div class="stops" aria-hidden="true">
+          <span class="stop"><img src="/assets/art/icons/fight.svg" alt=""></span>
+          <span class="line"></span>
+          <span class="stop" style="--c: var(--sky)"><img src="/assets/art/icons/event.svg" alt=""></span>
+          <span class="line"></span>
+          <span class="stop big" style="--c: var(--apple)"><img src="/assets/art/icons/boss.svg" alt=""></span>
+        </div>
+        <h3>Choose your path</h3>
+        <p>Three floors of branching paths: fights, elites, campfires, treasure, shops and strange “?” events, down to the boss.</p>
+      </li>
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <img src="/assets/art/icons/crunch.svg" alt="">
+          <img src="/assets/art/icons/lucky_clover.svg" alt="">
+          <img src="/assets/art/allies/carrot.svg" alt="">
+        </div>
+        <h3>Build it up</h3>
+        <p>Level up and choose 1 of 3 upgrades. Find combos and relics that bend the rules, hire veggie allies, and pack snacks for the hard fights.</p>
+      </li>
+      <li class="step">
+        <div class="step-art" aria-hidden="true">
+          <img src="/assets/art/icons/pepper_bomb.svg" alt="">
+          <img src="/assets/art/monsters/flytrap.svg" alt="">
+        </div>
+        <h3>Watch it fight</h3>
+        <p>The battles play themselves. Tap a snack when it counts: a Honey Drop to heal, a Pepper Bomb to hit them all.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="fruits" aria-labelledby="fruits-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Twelve fruits</span>
+      <h2 id="fruits-title">Each with a trick of its own</h2>
+      <p>Start with the Apple, the Orange or the Pear. The other nine open with achievements, and every fruit can be built three ways of its own.</p>
+    </div>
+    <ul class="fruits">
+      {%- for fruit in site.data.fruits %}
+      <li class="fruit">
+        <img src="/assets/art/fruits/{{ fruit.id }}.svg" alt="" width="76" height="76" loading="lazy">
+        <div>
+          {%- if fruit.start %}
+          <span class="open">Open from the start</span>
+          {%- endif %}
+          <h3>{{ fruit.name }}</h3>
+          <p>{{ fruit.about }}</p>
+          <p class="trick"><strong>{{ fruit.trick }}:</strong> {{ fruit.does }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section tinted" id="dungeons" aria-labelledby="dungeons-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Eight dungeons</span>
+      <h2 id="dungeons-title">Down through the house, out to the sea</h2>
+      <p>Each with its own monsters, elites and bosses, and a twist. Clear the house and the Rotten Core opens; beyond it lies the Coast, where the story ends.</p>
+    </div>
+    <ul class="dungeons">
+      {%- for dungeon in site.data.dungeons %}
+      <li class="dungeon">
+        <div class="dungeon-room" style="--room: url('/assets/art/rooms/{{ dungeon.room }}.svg')">
+          <img src="/assets/art/monsters/{{ dungeon.boss }}.svg" alt="{{ dungeon.boss_name }}" width="160" height="160" loading="lazy">
+        </div>
+        <div class="dungeon-body">
+          <span class="region">{{ dungeon.region }}</span>
+          <h3>{{ dungeon.name }}</h3>
+          <p>{{ dungeon.about }}</p>
+          {%- if dungeon.twist %}
+          <p class="twist">{{ dungeon.twist }}</p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <p class="dungeons-note">And three more, each with a prize to wear: the Pantry, six bosses in a row; the Garden Shed, three floors without a campfire; and the Sandbar, where the tide comes in.</p>
+  </div>
+</section>
+
+<section class="section" id="modes" aria-labelledby="modes-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">More ways down</span>
+      <h2 id="modes-title">Come back for more</h2>
+      <p>Once the first dungeons are cleared, the game keeps opening up.</p>
+    </div>
+    <ul class="cards">
+      {%- for mode in site.data.modes %}
+      <li class="card" style="--c: var({{ mode.color }})">
+        <div class="card-band">{{ mode.band }}</div>
+        <div class="card-body">
+          <img src="/assets/art/{{ mode.icon }}.svg" alt="" width="64" height="64" loading="lazy">
+          <h3>{{ mode.title }}</h3>
+          <p>{{ mode.text }}</p>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section tinted get" id="get" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Get the game</span>
+      <h2 id="get-title">Ready to go down?</h2>
+      <p>Fruit Dungeon is free on Google Play for Android phones, and coming soon to the App Store for iPhones.</p>
+    </div>
+    {% include stores.html %}
+    <ul class="fair">
+      <li>
+        <img src="/assets/art/looks/gold_medal.svg" alt="">
+        <div><strong>Fair to play</strong><span>Everything that helps you win is earned by playing.</span></div>
+      </li>
+      <li>
+        <img src="/assets/art/icons/not_a_scratch.svg" alt="">
+        <div><strong>One optional ad</strong><span>After a defeat, watch one to revive and fight that battle again. Nothing else needs it.</span></div>
+      </li>
+      <li>
+        <img src="/assets/art/icons/cozy_campfire.svg" alt="">
+        <div><strong>Plays offline</strong><span>Rivals meets other players when you're online. Your run is saved after every choice.</span></div>
+      </li>
+    </ul>
+    <div class="parade" aria-hidden="true">
+      {%- for fruit in site.data.fruits %}
+      <img src="/assets/art/fruits/{{ fruit.id }}.svg" alt="" width="64" height="64" loading="lazy">
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Fruit Dungeon",
+  "description": {{ site.description | strip_newlines | jsonify }},
+  "url": {{ "/" | absolute_url | jsonify }},
+  "image": {{ "/assets/img/share.jpg" | absolute_url | jsonify }},
+  "genre": ["Roguelike", "Autobattler"],
+  "gamePlatform": ["Android"],
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": { "@type": "Person", "name": {{ site.author | jsonify }} },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "sameAs": [{{ site.play_store_url | jsonify }}]
+}
+</script>

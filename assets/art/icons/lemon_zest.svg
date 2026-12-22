@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="46" cy="56" r="38" fill="#ffe14d" stroke="#7a6206" stroke-width="5.5"/>
+  <circle cx="46" cy="56" r="31" fill="#fff6c2"/>
+  <circle cx="46" cy="56" r="27" fill="#ffe873"/>
+  <path d="M46 56 L73 56 M46 56 L65.1 75.1 M46 56 L46 83 M46 56 L26.9 75.1 M46 56 L19 56 M46 56 L26.9 36.9 M46 56 L46 29 M46 56 L65.1 36.9" fill="none" stroke="#fff6c2" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="46" cy="56" r="4.5" fill="#fff6c2"/>
+  <path d="M33 42 Q36 38 40 37" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M80 4 L84.5 17.5 L98 22 L84.5 26.5 L80 40 L75.5 26.5 L62 22 L75.5 17.5 Z" fill="#fff" stroke="#7a6206" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>

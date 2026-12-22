@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9824a"/>
+      <stop offset="1" stop-color="#7a4f2a"/>
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f08a52"/>
+      <stop offset="1" stop-color="#b8532a"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 44 L50 14 L86 44 Z" fill="#5a6a7a" stroke="#2b2638" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M22 42 L78 42 L78 90 L22 90 Z" fill="url(#wood)" stroke="#2b2638" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M32 44 L32 88 M68 44 L68 88" fill="none" stroke="#5a3a1e" stroke-width="2"/>
+  <path d="M40 56 L60 56 L60 90 L40 90 Z" fill="#2a1f2e" stroke="#2b2638" stroke-width="3"/>
+  <path d="M60 56 L70 60 L70 92 L60 90 Z" fill="#c99a5b" stroke="#2b2638" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="66" cy="76" r="1.8" fill="#f6c443"/>
+  <path d="M38 80 L62 80 L58 96 L42 96 Z" fill="url(#pot)" stroke="#2b2638" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M36 76 L64 76 L64 82 L36 82 Z" fill="#f08a52" stroke="#2b2638" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M50 76 C50 66 51 58 53 52" fill="none" stroke="#2f7a3a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M51 66 C44 56 34 58 34 63 C38 68 45 69 51 66 Z" fill="#5cc35a" stroke="#2b2638" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M52 58 C58 46 70 46 71 51 C68 57 60 60 52 58 Z" fill="#7ad86b" stroke="#2b2638" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

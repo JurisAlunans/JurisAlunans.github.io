@@ -1,4 +1,25 @@
-title: Mārcis Čaupjonoks
-description: Games for phones.
+# Fruit Dungeon's website: the game's home page, its privacy policy and how
+# to delete your data. GitHub Pages builds it with Jekyll (see README.md).
+title: Fruit Dungeon
+description: >-
+  A roguelike autobattler, with fruit. Pick a fruit, build it up, and battle
+  down the dungeon. Free on Android, soon on iPhone.
+author: Mārcis Čaupjonoks
+url: https://jurisalunans.github.io
+contact_email: marcis.caupjonoks@gmail.com
+
+# Where to get the game. The App Store's page isn't out yet: while
+# app_store_url is empty, the site says "Coming soon" in its place. When the
+# iPhone app is out, set it to https://apps.apple.com/app/id6846297334
+play_store_url: https://play.google.com/store/apps/details?id=com.jurisalunans.fruitdungeon
+app_store_url: ""
+
 exclude:
   - README.md
+
+# Every page gets the site's look; the home page asks for its own.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

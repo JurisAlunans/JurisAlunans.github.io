@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8de99"/>
+      <stop offset="1" stop-color="#d6a552"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fd3ec"/>
+      <stop offset="1" stop-color="#2a86ad"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 31 L50 10" fill="none" stroke="#2b2638" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 10 L64 15 L50 20 Z" fill="#e2343f" stroke="#2b2638" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M6 86 C16 76 84 76 94 86 Z" fill="url(#sand)" stroke="#2b2638" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M22 82 L22 47 L26 47 L26 51 L29 51 L29 47 L33 47 L33 51 L36 51 L36 47 L40 47 L40 30 L44 30 L44 34 L48 34 L48 30 L52 30 L52 34 L56 34 L56 30 L60 30 L60 47 L64 47 L64 51 L67 51 L67 47 L71 47 L71 51 L74 51 L74 47 L78 47 L78 82 Z" fill="url(#sand)" stroke="#2b2638" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M24 62 L38 62 M42 50 L58 50 M62 62 L76 62" fill="none" stroke="#b8873c" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45 82 L45 71 C45 65 55 65 55 71 L55 82 Z" fill="#7a4f2a" stroke="#2b2638" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M29 67 L33 67 L33 73 L29 73 Z M67 67 L71 67 L71 73 L67 73 Z" fill="#7a4f2a" stroke="#2b2638" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="50" cy="42" r="2.4" fill="#ffd9c4" stroke="#2b2638" stroke-width="1.5"/>
+  <circle cx="31" cy="56" r="1.8" fill="#ffffff" stroke="#2b2638" stroke-width="1.2"/>
+  <circle cx="69" cy="56" r="1.8" fill="#ffffff" stroke="#2b2638" stroke-width="1.2"/>
+  <path d="M2 90 C12 84 22 94 32 89 C42 84 52 94 62 89 C72 84 82 94 98 87 L98 98 L2 98 Z" fill="url(#sea)" stroke="#2b2638" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M10 89 C14 87 18 88 21 90 M42 88 C46 86 50 87 53 89 M74 88 C78 86 82 87 85 89" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

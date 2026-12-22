@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes rise{0%{transform:translateY(0) scale(0)}50%{transform:translateY(calc(var(--a) * -0.5px)) scale(1)}100%{transform:translateY(calc(var(--a) * -1px)) scale(0)}}@keyframes pulse{from{transform:scale(calc(1 - var(--a)))}to{transform:scale(calc(1 + var(--a)))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <radialGradient id="rot" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#9a9858"/>
+      <stop offset="0.55" stop-color="#6b6a34"/>
+      <stop offset="1" stop-color="#3c3b1b"/>
+    </radialGradient>
+    <radialGradient id="eye" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#fff59a"/>
+      <stop offset="1" stop-color="#d9c52a"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="50" cy="93" rx="34" ry="5" fill="#000" opacity="0.25"/>
+  <g class="mv rise" style="transform-origin:34px 80px;--a:-12;animation-name:rise;animation-duration:2s;animation-delay:-0.922s"><g>
+    <path d="M34 76 C36.5 80 37.5 82 37.5 83.5 A3.5 3.5 0 0 1 30.5 83.5 C30.5 82 31.5 80 34 76 Z" fill="#4a4920" stroke="#262510" stroke-width="1.3"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:56px 84px;--a:-10;animation-name:rise;animation-duration:2s;animation-delay:-1.822s"><g>
+    <path d="M56 80 C58.5 84 59.5 86 59.5 87.5 A3.5 3.5 0 0 1 52.5 87.5 C52.5 86 53.5 84 56 80 Z" fill="#4a4920" stroke="#262510" stroke-width="1.3"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:70px 78px;--a:-12;animation-name:rise;animation-duration:2s;animation-delay:-2.422s"><g>
+    <path d="M70 74 C72.5 78 73.5 80 73.5 81.5 A3.5 3.5 0 0 1 66.5 81.5 C66.5 80 67.5 78 70 74 Z" fill="#4a4920" stroke="#262510" stroke-width="1.3"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:30px 58px;--a:0.05;animation-name:pulse;animation-duration:1.047s;animation-delay:-0.966s"><g>
+    <circle cx="28" cy="58" r="22" fill="url(#rot)" stroke="#232310" stroke-width="3"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:72px 58px;--a:0.05;animation-name:pulse;animation-duration:1.047s;animation-delay:-1.632s"><g>
+    <circle cx="72" cy="58" r="22" fill="url(#rot)" stroke="#232310" stroke-width="3"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:50px 66px;--a:0.04;animation-name:pulse;animation-duration:1.208s;animation-delay:-1.499s"><g>
+    <circle cx="50" cy="66" r="24" fill="url(#rot)" stroke="#232310" stroke-width="3"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:50px 38px;--a:0.05;animation-name:pulse;animation-duration:1.122s;animation-delay:-2.106s"><g>
+    <circle cx="50" cy="40" r="26" fill="url(#rot)" stroke="#232310" stroke-width="3"/>
+    <ellipse cx="40" cy="28" rx="8" ry="5" transform="rotate(-25 40 28)" fill="#fff" opacity="0.15"/>
+  </g></g>
+  <g fill="#6b6a34">
+    <circle cx="50" cy="58" r="16"/>
+    <circle cx="36" cy="60" r="10"/>
+    <circle cx="64" cy="60" r="10"/>
+  </g>
+  <g>
+    <g class="mv once" style="transform-origin:50px 38px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-2.013s"><g>
+      <circle cx="50" cy="38" r="8" fill="url(#eye)" stroke="#232310" stroke-width="2"/>
+      <circle cx="47.5" cy="38.5" r="3.6" fill="#1f1a10"/>
+    </g></g>
+    <g class="mv once" style="transform-origin:32px 54px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.214s"><g>
+      <circle cx="32" cy="54" r="6" fill="url(#eye)" stroke="#232310" stroke-width="2"/>
+      <circle cx="30" cy="54.5" r="2.8" fill="#1f1a10"/>
+    </g></g>
+    <g class="mv once" style="transform-origin:68px 52px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-4.113s"><g>
+      <circle cx="68" cy="52" r="6" fill="url(#eye)" stroke="#232310" stroke-width="2"/>
+      <circle cx="66" cy="52.5" r="2.8" fill="#1f1a10"/>
+    </g></g>
+    <g class="mv once" style="transform-origin:22px 68px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-4.713s"><g>
+      <circle cx="22" cy="68" r="4" fill="url(#eye)" stroke="#232310" stroke-width="1.6"/>
+      <circle cx="20.8" cy="68.4" r="1.9" fill="#1f1a10"/>
+    </g></g>
+    <g class="mv once" style="transform-origin:78px 70px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-2.513s"><g>
+      <circle cx="78" cy="70" r="4.4" fill="url(#eye)" stroke="#232310" stroke-width="1.6"/>
+      <circle cx="76.6" cy="70.4" r="2" fill="#1f1a10"/>
+    </g></g>
+    <path d="M40 72 Q47 66 56 71" fill="none" stroke="#232310" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

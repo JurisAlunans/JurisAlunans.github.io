@@ -1,0 +1,15 @@
+<div class="stores">
+  <a class="store-badge" href="{{ site.play_store_url }}">
+    <img src="/assets/img/badges/google-play.png" alt="Get it on Google Play" width="188" height="56">
+  </a>
+  {%- if site.app_store_url and site.app_store_url != "" %}
+  <a class="store-badge" href="{{ site.app_store_url }}">
+    <img src="/assets/img/badges/app-store.svg" alt="Download on the App Store" width="168" height="56">
+  </a>
+  {%- else %}
+  <span class="store-soon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>
+    <span><small>Coming soon</small><strong>on the App Store</strong></span>
+  </span>
+  {%- endif %}
+</div>

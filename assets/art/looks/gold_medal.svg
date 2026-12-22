@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -18 24 28"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <radialGradient id="look-gold-medal-disc" cx="0.38" cy="0.34" r="0.75">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.55" stop-color="#f6c443"/>
+      <stop offset="1" stop-color="#b07418"/>
+    </radialGradient>
+  </defs>
+  <g class="mv sway" style="transform-origin:0px -16px;--a:4;animation-name:sway;animation-duration:1.745s;animation-delay:-0.328s"><g>
+    <path d="M-7 -16 L-2.5 -16 L3 -5 L-1.5 -5 Z" fill="#e0303e" stroke="#6b1222" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M7 -16 L2.5 -16 L-3 -5 L1.5 -5 Z" fill="#3b7fe8" stroke="#173b7a" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="7" fill="url(#look-gold-medal-disc)" stroke="#6b4508" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="5.2" fill="none" stroke="#c0841a" stroke-width="0.9"/>
+    <path d="M0 -3.6 L0.9 -1.2 L3.4 -1.1 L1.4 0.5 L2.1 2.9 L0 1.5 L-2.1 2.9 L-1.4 0.5 L-3.4 -1.1 L-0.9 -1.2 Z" fill="#fff3a6" stroke="#8a5a0c" stroke-width="0.6" stroke-linejoin="round"/>
+    <path d="M-4.6 -2.6 Q-3.8 -4.6 -1.8 -5.4" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity="0.8"/>
+  </g></g>
+</svg>

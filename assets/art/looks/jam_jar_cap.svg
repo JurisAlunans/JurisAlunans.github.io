@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -24 40 28">
+  <defs>
+    <clipPath id="look-jam-cloth">
+      <path d="M-15.5 -10.5 C-15.5 -17 -8 -20 0 -20 C8 -20 15.5 -17 15.5 -10.5 L17 -1.5 L14.6 0.4 L12.4 -1.4 L10 0.6 L7.6 -1.4 L5 0.6 L2.6 -1.4 L0 0.6 L-2.6 -1.4 L-5 0.6 L-7.6 -1.4 L-10 0.6 L-12.4 -1.4 L-14.6 0.4 L-17 -1.5 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M-15.5 -10.5 C-15.5 -17 -8 -20 0 -20 C8 -20 15.5 -17 15.5 -10.5 L17 -1.5 L14.6 0.4 L12.4 -1.4 L10 0.6 L7.6 -1.4 L5 0.6 L2.6 -1.4 L0 0.6 L-2.6 -1.4 L-5 0.6 L-7.6 -1.4 L-10 0.6 L-12.4 -1.4 L-14.6 0.4 L-17 -1.5 Z" fill="#fff6ec"/>
+  <path d="M-17 -21 H-13.6 V2 H-17 Z M-10.2 -21 H-6.8 V2 H-10.2 Z M-3.4 -21 H0 V2 H-3.4 Z M3.4 -21 H6.8 V2 H3.4 Z M10.2 -21 H13.6 V2 H10.2 Z            M-18 -19.6 H18 V-16.2 H-18 Z M-18 -12.8 H18 V-9.4 H-18 Z M-18 -6 H18 V-2.6 H-18 Z" clip-path="url(#look-jam-cloth)" fill="#e2343f" opacity="0.55"/>
+  <path d="M-15.5 -10.5 C-15.5 -17 -8 -20 0 -20 C8 -20 15.5 -17 15.5 -10.5 L17 -1.5 L14.6 0.4 L12.4 -1.4 L10 0.6 L7.6 -1.4 L5 0.6 L2.6 -1.4 L0 0.6 L-2.6 -1.4 L-5 0.6 L-7.6 -1.4 L-10 0.6 L-12.4 -1.4 L-14.6 0.4 L-17 -1.5 Z" fill="none" stroke="#7a1420" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M-15.4 -10.6 C-8 -8.4 8 -8.4 15.4 -10.6" fill="none" stroke="#7a1420" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+  <path d="M-16 -6.4 C-8 -4.6 8 -4.6 16 -6.4" fill="none" stroke="#c99a5b" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M0 -5.2 C-3.6 -9 -7 -7.6 -6.2 -5.4 C-5.6 -3.8 -2.4 -4.4 0 -5.2 Z" fill="#e6bd7f" stroke="#7a5426" stroke-width="0.9" stroke-linejoin="round"/>
+  <path d="M0 -5.2 C3.6 -9 7 -7.6 6.2 -5.4 C5.6 -3.8 2.4 -4.4 0 -5.2 Z" fill="#e6bd7f" stroke="#7a5426" stroke-width="0.9" stroke-linejoin="round"/>
+  <path d="M-0.6 -4.8 L-2.6 -0.6 M0.6 -4.8 L2.4 -0.8" fill="none" stroke="#c99a5b" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="0" cy="-5.2" r="1.3" fill="#c99a5b" stroke="#7a5426" stroke-width="0.7"/>
+  <path d="M-10.6 -15.2 C-7.6 -17.8 -3.6 -18.8 -0.4 -18.8" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" opacity="0.7"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="wicker" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0cd85"/>
+      <stop offset="1" stop-color="#b47c34"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 50 C24 10 76 10 76 50" fill="none" stroke="#5a3a14" stroke-width="11" stroke-linecap="round"/>
+  <path d="M24 50 C24 10 76 10 76 50" fill="none" stroke="#d9a75a" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M18 50 Q22 36 34 42 Q44 32 56 41 Q68 33 80 48 Z" fill="#fff6ea" stroke="#7a1a1a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M26 42 L33 42 L33 49 L26 49 Z M41 39 L48 39 L48 46 L41 46 Z M56 41 L63 41 L63 48 L56 48 Z M70 41 L77 41 L77 48 L70 48 Z M34 46 L41 46 L41 50 L34 50 Z M48 46 L56 46 L56 50 L48 50 Z M63 46 L70 46 L70 50 L63 50 Z" fill="#e23b45"/>
+  <path d="M15 52 L85 52 L77 90 L23 90 Z" fill="url(#wicker)" stroke="#5a3a14" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M18 66 L82 66 M21 78 L79 78" fill="none" stroke="#7a5220" stroke-width="3"/>
+  <path d="M35 53 L37 89 M50 53 L50 89 M65 53 L63 89" fill="none" stroke="#7a5220" stroke-width="2.5" opacity="0.7"/>
+  <rect x="11" y="47" width="78" height="9" rx="3.5" fill="#d9a75a" stroke="#5a3a14" stroke-width="4"/>
+  <path d="M18 51 L38 51" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.5"/>
+</svg>

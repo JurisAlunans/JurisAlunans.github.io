@@ -1,0 +1,21 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/art/fruits/apple.svg" alt="" width="44" height="44">
+        <div><strong>Fruit Dungeon</strong>A game by {{ site.author }}</div>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/fruit-dungeon/privacy/">Privacy policy</a></li>
+        <li><a href="/fruit-dungeon/delete-data/">Deleting your data</a></li>
+        <li><a href="mailto:{{ site.contact_email }}">Contact</a></li>
+        <li><a href="{{ site.play_store_url }}">Google Play</a></li>
+        {%- if site.app_store_url and site.app_store_url != "" %}
+        <li><a href="{{ site.app_store_url }}">App Store</a></li>
+        {%- endif %}
+      </ul>
+    </div>
+    <p class="legal">© {{ site.time | date: "%Y" }} {{ site.author }}. Google Play and the Google Play logo are trademarks of Google LLC.{% if site.app_store_url and site.app_store_url != "" %} Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.{% endif %}</p>
+  </div>
+</footer>

@@ -1,15 +1,106 @@
 # JurisAlunans.github.io
 
-The small public website behind Fruit Dungeon's Google Play listing,
-published by GitHub Pages at <https://jurisalunans.github.io/>.
+Fruit Dungeon's website, published by GitHub Pages at
+<https://jurisalunans.github.io/>: the game's home page, its privacy
+policy, how to delete your data, and `app-ads.txt`. GitHub Pages builds it
+with Jekyll from `main` by itself, a minute or so after every push.
 
-- `fruit-dungeon/privacy.md`: the game's privacy policy, at
-  <https://jurisalunans.github.io/fruit-dungeon/privacy/>. Its source is
-  `docs/privacy-policy.md` in the game's repository: change it there,
-  then copy it here (keeping the front matter at the top).
-- `fruit-dungeon/delete-data.md`: how to delete what the game keeps off
-  the phone, at <https://jurisalunans.github.io/fruit-dungeon/delete-data/>
-  (the Data safety form's deletion link). Its source is
-  `docs/delete-data.md` in the game's repository.
-- `app-ads.txt` (once there's an AdMob account): the line AdMob gives,
-  at the site's root, where advertisers look for it.
+## Addresses that must not move
+
+The stores and AdMob point at these. Keep them where they are.
+
+| Address | What | Who links to it |
+| --- | --- | --- |
+| `/fruit-dungeon/privacy/` | the privacy policy | Google Play, the App Store, the game (Settings) |
+| `/fruit-dungeon/delete-data/` | how to delete your data | Google Play's Data safety form |
+| `/app-ads.txt` | AdMob's line | advertisers, at the root of the domain |
+| `/` | the home page | the store pages (website, support and marketing URL) |
+
+## What's where
+
+- `index.html`: the home page. Its texts are in `_data/`: the
+  screenshots' captions (`shots.yml`), the twelve fruits (`fruits.yml`),
+  the eight dungeons (`dungeons.yml`) and the other ways to play
+  (`modes.yml`). They come from the game and its store listing: each file
+  says where.
+- `fruit-dungeon/privacy.md`, `fruit-dungeon/delete-data.md`: the policy and
+  the deletion page, in Markdown (below).
+- `_config.yml`: the site's name and description, the contact email, and
+  **the store links**.
+- `_layouts/base.html` (every page: header, footer), `_layouts/default.html`
+  (the Markdown pages), `_includes/` (the head, the header, the footer, the
+  store badges).
+- `assets/css/site.css`, `assets/js/site.js`: the look, in the game's own
+  colors and fonts, and a little script (the screenshots' arrows and big
+  view, the policy's list of sections). The pages work without it.
+- `assets/art/`, `assets/shots/`, `assets/img/`, `assets/fonts/`: the game's
+  art, screenshots, icons and fonts, exported from the game (below).
+  `assets/img/badges/` holds the official store badges, unaltered.
+- `404.html`: the page for a wrong address. `fruit-dungeon/index.html`
+  sends `/fruit-dungeon/` to the home page.
+
+## When the policy changes
+
+As before: change `docs/privacy-policy.md` (or `docs/delete-data.md`) in the
+game's repository, then copy it over `fruit-dungeon/privacy.md` (or
+`delete-data.md`) here, keeping the front matter at the top:
+
+```
+---
+title: "Fruit Dungeon: privacy policy"
+permalink: /fruit-dungeon/privacy/
+---
+```
+
+The page's look comes by itself: its first heading and its
+`*Last updated: ...*` line go in the band at the top, and its `##` sections
+make the list beside it.
+
+## When the iPhone app is out
+
+In `_config.yml`, set
+
+```
+app_store_url: https://apps.apple.com/app/id6846297334
+```
+
+Until then the site shows "Coming soon on the App Store" in place of
+Apple's badge (Apple's guidelines want its badge only for apps on the
+store). With the link set, the badge, the footer link and Apple's
+trademark line appear everywhere.
+
+## The art
+
+The characters, rooms and icons are the game's own SVGs. A sprite in the
+game draws every pose at once (idle, winding up, attacking, hurt) and the
+game moves its parts, so they can't be copied as they are: `_tools/`
+writes each again with its idle pose only and its motions (blinks, swaying
+leaves) as CSS animations. It also makes the screenshots' WebP files (from
+the store's raw screenshots), the icons and share picture, and the fonts.
+After the art or the screenshots change in the game:
+
+```
+cd _tools
+npm install
+node export_art.mjs ../../fruit-dungeon            # everything
+node export_art.mjs ../../fruit-dungeon sprites    # or only: sprites shots icons fonts
+```
+
+The path is the game's repository. The fonts (Fredoka and Nunito, SIL Open
+Font License, licenses beside them) come whole from Google Fonts'
+repository: the game's own copies lack letters like ā and Č.
+
+## Trying it before pushing
+
+GitHub Pages builds with the `github-pages` gem (Jekyll 3.10). To build
+the same way here:
+
+```
+gem install github-pages webrick csv base64 bigdecimal logger
+# with a Gemfile holding: gem "github-pages", group: :jekyll_plugins
+bundle exec jekyll serve
+```
+
+Without Ruby installed system-wide, Homebrew's portable Ruby works
+(`github.com/Homebrew/homebrew-portable-ruby`, releases), with `GEM_HOME`
+set to a folder of your own.

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.5" stop-color="#f6c443"/>
+      <stop offset="1" stop-color="#c0841a"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="22" rx="34" ry="10" fill="none" stroke="#fff" stroke-width="2" opacity="0.35"/>
+  <path d="M24.0 17.0 L25.8 21.6 L30.7 21.8 L26.9 24.9 L28.1 29.7 L24.0 27.0 L19.9 29.7 L21.1 24.9 L17.3 21.8 L22.2 21.6 Z M50.0 7.0 L51.8 11.6 L56.7 11.8 L52.9 14.9 L54.1 19.7 L50.0 17.0 L45.9 19.7 L47.1 14.9 L43.3 11.8 L48.2 11.6 Z M76.0 15.0 L77.8 19.6 L82.7 19.8 L78.9 22.9 L80.1 27.7 L76.0 25.0 L71.9 27.7 L73.1 22.9 L69.3 19.8 L74.2 19.6 Z" fill="#ffe066" stroke="#8a5a00" stroke-width="2" stroke-linejoin="round"/>
+  <g transform="rotate(-22 50 64)">
+    <path d="M18 80 L18 46 L34 62 L50 38 L66 62 L82 46 L82 80 Z" fill="url(#gold)" stroke="#6b4508" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="16" y="72" width="68" height="12" rx="3" fill="#e0a830" stroke="#6b4508" stroke-width="4"/>
+    <circle cx="18" cy="44" r="5" fill="url(#gold)" stroke="#6b4508" stroke-width="3"/>
+    <circle cx="50" cy="36" r="5" fill="url(#gold)" stroke="#6b4508" stroke-width="3"/>
+    <circle cx="82" cy="44" r="5" fill="url(#gold)" stroke="#6b4508" stroke-width="3"/>
+    <circle cx="50" cy="78" r="4.5" fill="#e0303e" stroke="#5a0a14" stroke-width="2"/>
+    <circle cx="32" cy="78" r="3.5" fill="#56c8f5" stroke="#1d4a6a" stroke-width="2"/>
+    <circle cx="68" cy="78" r="3.5" fill="#6cc03a" stroke="#1f4a1a" stroke-width="2"/>
+    <path d="M26 66 L28 54" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

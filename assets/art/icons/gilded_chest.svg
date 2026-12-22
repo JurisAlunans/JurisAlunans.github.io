@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#ffe98a"/>
+      <stop offset="0.55" stop-color="#f2bb3a"/>
+      <stop offset="1" stop-color="#b9780f"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#e3a52c"/>
+      <stop offset="1" stop-color="#94590a"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.5" stop-color="#f6c443"/>
+      <stop offset="1" stop-color="#c0841a"/>
+    </linearGradient>
+  </defs>
+  <rect x="11" y="45" width="78" height="40" rx="5" fill="url(#body)" stroke="#5c3a06" stroke-width="5"/>
+  <path d="M11 47 L11 33 C11 19 25 11 50 11 C75 11 89 19 89 33 L89 47 Z" fill="url(#body)" stroke="#5c3a06" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M17 22 Q30 16 44 15" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M24 15 L24 85 L33 85 L33 13 Z" fill="url(#band)" stroke="#5c3a06" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M67 13 L67 85 L76 85 L76 15 Z" fill="url(#band)" stroke="#5c3a06" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="8" y="41" width="84" height="9" rx="3" fill="url(#band)" stroke="#5c3a06" stroke-width="3.5"/>
+  <rect x="40" y="36" width="20" height="23" rx="4" fill="#e8414f" stroke="#5c0f1a" stroke-width="3.5"/>
+  <circle cx="50" cy="45" r="3.2" fill="#3f0a12"/>
+  <path d="M50 46 L50 53" fill="none" stroke="#3f0a12" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="20" cy="88" rx="11" ry="6" fill="url(#coin)" stroke="#6b4508" stroke-width="3.5"/>
+  <ellipse cx="50" cy="91" rx="11" ry="6" fill="url(#coin)" stroke="#6b4508" stroke-width="3.5"/>
+  <ellipse cx="80" cy="88" rx="11" ry="6" fill="url(#coin)" stroke="#6b4508" stroke-width="3.5"/>
+  <ellipse cx="35" cy="83" rx="11" ry="6" fill="url(#coin)" stroke="#6b4508" stroke-width="3.5"/>
+</svg>

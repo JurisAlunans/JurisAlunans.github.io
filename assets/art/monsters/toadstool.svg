@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes rise{0%{transform:translateY(0) scale(0)}50%{transform:translateY(calc(var(--a) * -0.5px)) scale(1)}100%{transform:translateY(calc(var(--a) * -1px)) scale(0)}}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <radialGradient id="cap" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ff8a7a"/>
+      <stop offset="0.5" stop-color="#d93a3a"/>
+      <stop offset="1" stop-color="#8a1818"/>
+    </radialGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff8e6"/>
+      <stop offset="0.5" stop-color="#f1e2c2"/>
+      <stop offset="1" stop-color="#c7b087"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="92" rx="30" ry="5" fill="#000" opacity="0.3"/>
+  <g class="mv rise" style="transform-origin:22px 28px;--a:22;animation-name:rise;animation-duration:2.5s;animation-delay:-1.425s"><g>
+    <circle cx="22" cy="28" r="2.8" fill="#e8d8b8" stroke="#7a6a48" stroke-width="1"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:50px 12px;--a:14;animation-name:rise;animation-duration:2.5s;animation-delay:-2.05s"><g>
+    <circle cx="50" cy="12" r="2.4" fill="#e8d8b8" stroke="#7a6a48" stroke-width="1"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:76px 24px;--a:20;animation-name:rise;animation-duration:2.5s;animation-delay:-2.675s"><g>
+    <circle cx="76" cy="24" r="2.8" fill="#e8d8b8" stroke="#7a6a48" stroke-width="1"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:36px 18px;--a:18;animation-name:rise;animation-duration:2.5s;animation-delay:-3.3s"><g>
+    <circle cx="36" cy="18" r="2.2" fill="#e8d8b8" stroke="#7a6a48" stroke-width="1"/>
+  </g></g>
+  <path d="M32 50 C30 64 30 80 34 90 L66 90 C70 80 70 64 68 50 Z" fill="url(#stem)" stroke="#6b5530" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 56 C66 66 66 78 63 88" fill="none" stroke="#b39a6a" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <g class="mv sway" style="transform-origin:50px 52px;--a:3;animation-name:sway;animation-duration:1.745s;animation-delay:-1.99s"><g>
+    <path d="M8 52 C8 30 28 18 50 18 C72 18 92 30 92 52 C92 56 88 58 82 56 C70 52 30 52 18 56 C12 58 8 56 8 52 Z" fill="url(#cap)" stroke="#5a0c0c" stroke-width="3" stroke-linejoin="round"/>
+    <g fill="#fff6ea" stroke="#c9a88a" stroke-width="1.2">
+      <ellipse cx="50" cy="28" rx="7" ry="5"/>
+      <ellipse cx="28" cy="38" rx="6" ry="4.5"/>
+      <ellipse cx="72" cy="36" rx="6.5" ry="5"/>
+      <ellipse cx="16" cy="50" rx="3.5" ry="2.6"/>
+      <ellipse cx="86" cy="48" rx="4" ry="3"/>
+      <ellipse cx="58" cy="44" rx="3.5" ry="2.6"/>
+      <ellipse cx="40" cy="47" rx="3" ry="2.2"/>
+    </g>
+    <ellipse cx="30" cy="27" rx="8" ry="3.5" transform="rotate(-25 30 27)" fill="#fff" opacity="0.3"/>
+  </g></g>
+  <g transform="translate(48 70)">
+    <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.295s"><g>
+      <ellipse cx="-8" cy="0" rx="5.5" ry="6" fill="#fff" stroke="#5a4520" stroke-width="2"/>
+      <ellipse cx="8" cy="0" rx="5.5" ry="6" fill="#fff" stroke="#5a4520" stroke-width="2"/>
+      <circle cx="-10" cy="1" r="3" fill="#1f1a26"/>
+      <circle cx="6" cy="1" r="3" fill="#1f1a26"/>
+    </g></g>
+    <path d="M-15 -9 L-4 -4.5 M15 -9 L4 -4.5" fill="none" stroke="#5a4520" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-7 13 Q-1 8 5 13" fill="none" stroke="#5a4520" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+</svg>

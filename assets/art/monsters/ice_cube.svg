@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes bob{from{transform:translateY(calc(var(--a) * -1px))}to{transform:translateY(calc(var(--a) * 1px))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0fbff"/>
+      <stop offset="0.45" stop-color="#b3e2f8"/>
+      <stop offset="1" stop-color="#6aaed4"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="91" rx="30" ry="5.5" fill="#000" opacity="0.25"/>
+  <g class="mv bob" style="transform-origin:0px 0px;--a:1.2;animation-name:bob;animation-duration:1.257s;animation-delay:-2.408s"><g>
+    <rect x="20" y="31" width="60" height="58" rx="10" fill="url(#ice)" stroke="#2f6f99" stroke-width="3"/>
+    <path d="M24 42 Q24 35 31 35 L69 35" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M28 52 L40 40 M28 60 L48 40" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M76 70 L76 80 Q76 85 70 85" fill="none" stroke="#3f84ad" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    <path d="M62 31 L64 36 L66 31" fill="#eaf8ff" stroke="#2f6f99" stroke-width="1.5" stroke-linejoin="round"/>
+    <g transform="translate(48 64)">
+      <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-4.553s"><g>
+        <ellipse cx="-10" cy="0" rx="4" ry="5" fill="#1f2a3a"/>
+        <ellipse cx="10" cy="0" rx="4" ry="5" fill="#1f2a3a"/>
+        <circle cx="-11.3" cy="-1.8" r="1.5" fill="#fff"/>
+        <circle cx="8.7" cy="-1.8" r="1.5" fill="#fff"/>
+      </g></g>
+      <path d="M-5 10 L5 10" fill="none" stroke="#1f2a3a" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+  </g></g>
+</svg>

@@ -1,0 +1,66 @@
+# The twelve fruits, as the game describes them (lib/run/model/fruit.dart:
+# each fruit's description and its signature's title and summary), and how
+# each opens (lib/achievements/achievement.dart).
+- id: apple
+  name: Apple
+  about: Balanced. Often lands critical hits for double damage.
+  trick: Crunch
+  does: Each critical hit adds damage.
+  start: true
+- id: orange
+  name: Orange
+  about: Quick and zesty. Every hit splashes juice on all enemies, and its juice gets through 1 armor.
+  trick: Zest
+  does: Faster with every monster that falls.
+  start: true
+- id: pear
+  name: Pear
+  about: Tough skin, heavy hits. Armor shrugs off small blows.
+  trick: Thick Skin
+  does: Harder with every few hits taken.
+  start: true
+- id: lemon
+  name: Lemon
+  about: Quick and sharp. So sour that monsters lose their bite.
+  trick: Pucker
+  does: Each hit makes a monster hit softer.
+- id: coconut
+  name: Coconut
+  about: A hard shell and a soft heart. The shell cracks, slowly.
+  trick: Hard Shell
+  does: Armored; cracks make it hit harder.
+- id: watermelon
+  name: Watermelon
+  about: Huge, slow and full of seeds.
+  trick: Seed Spit
+  does: Every 3rd attack spits seeds at all.
+- id: cherry
+  name: Cherry
+  about: "Two cherries on one stem: small, but there are two."
+  trick: Twins
+  does: Every attack strikes twice.
+- id: pomegranate
+  name: Pomegranate
+  about: A tough rind full of seeds. The more it hurts, the harder it hits.
+  trick: Burst Heart
+  does: Hits harder the more hurt it is.
+- id: kiwi
+  name: Kiwi
+  about: Small, fuzzy and quick on its feet. Hard to hit.
+  trick: Sidestep
+  does: Dodges hits, sooner the more it takes.
+- id: banana
+  name: Banana
+  about: A slow starter. The longer a fight lasts, the riper it hits.
+  trick: Ripen
+  does: Hits harder the longer it fights.
+- id: grapes
+  name: Grapes
+  about: A bunch of grapes. When it gets hurt, a grape pops and heals it.
+  trick: Spare Grapes
+  does: Hurt, a grape pops and heals it.
+- id: strawberry
+  name: Strawberry
+  about: Fresh from the patch. Its first hit on every monster lands twice as hard.
+  trick: Fresh-Picked
+  does: Its first hit on each monster does double.

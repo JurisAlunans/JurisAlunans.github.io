@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="grape" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#d2abf2"/>
+      <stop offset="0.5" stop-color="#8a4fc4"/>
+      <stop offset="1" stop-color="#4f2580"/>
+    </radialGradient>
+  </defs>
+  <path d="M50 22 Q49 12 55 5" fill="none" stroke="#3f2414" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="36" cy="32" r="12" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="31.8" cy="27.8" r="2.2" fill="#fff" opacity="0.75"/>
+  <circle cx="60" cy="30" r="12" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="55.8" cy="25.8" r="2.2" fill="#fff" opacity="0.75"/>
+  <circle cx="30" cy="54" r="12" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="25.8" cy="49.8" r="2.2" fill="#fff" opacity="0.75"/>
+  <circle cx="54" cy="54" r="13" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="49.5" cy="49.5" r="2.3" fill="#fff" opacity="0.75"/>
+  <circle cx="42" cy="76" r="12" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="37.8" cy="71.8" r="2.2" fill="#fff" opacity="0.75"/>
+  <g stroke="#8a4fc4" stroke-width="4.5" stroke-linecap="round">
+    <path d="M80 50 L92 44 M82 64 L95 66 M74 76 L82 88"/>
+  </g>
+  <circle cx="76" cy="62" r="9" fill="url(#grape)" stroke="#2e1250" stroke-width="4"/>
+  <circle cx="72.8" cy="58.9" r="1.6" fill="#fff" opacity="0.75"/>
+</svg>

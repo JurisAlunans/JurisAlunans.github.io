@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="glass" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#bfeaff"/>
+      <stop offset="1" stop-color="#5aa6d6"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(-7.5 -10) scale(1.15)">
+    <path d="M50 35 C41 27 18 28 17 53 C16 75 32 90 44 88.5 C47 88 53 88 56 88.5 C68 90 84 75 83 53 C82 28 59 27 50 35 Z" fill="url(#glass)" stroke="#24587a" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M50 37 L36 58 L44 86 M50 37 L66 60 L56 87 M36 58 L66 60 M17 53 L36 58 M83 53 L66 60" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" opacity="0.75"/>
+    <ellipse cx="31" cy="46" rx="5" ry="9" transform="rotate(28 31 46)" fill="#fff" opacity="0.8"/>
+    <path d="M50 37 Q48.5 27 52.5 18" fill="none" stroke="#24587a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M50 37 Q48.5 27 52.5 18" fill="none" stroke="#e6f7ff" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M71 40 L64 51 L72 57 L62 71" fill="none" stroke="#24587a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 51 L58 49" fill="none" stroke="#24587a" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

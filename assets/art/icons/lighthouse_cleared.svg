@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c8c0d0"/></linearGradient>
+    <linearGradient id="stripe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6a6a"/><stop offset="1" stop-color="#a82a3a"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd166" stop-opacity="0"/><stop offset="1" stop-color="#ffd166" stop-opacity="0.85"/></linearGradient>
+  </defs>
+  <path d="M2 10 L44 26 L44 34 L2 46 Z" fill="url(#beam)"/>
+  <path d="M98 10 L56 26 L56 34 L98 46 Z" fill="url(#beam)"/>
+  <path d="M30 94 L36 40 L64 40 L70 94 Z" fill="url(#tower)" stroke="#2a1e34" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M34.5 52 L65.5 52 L67 66 L33 66 Z M32 78 L68 78 L69.4 90 L30.6 90 Z" fill="url(#stripe)"/>
+  <path d="M30 94 L36 40 L64 40 L70 94 Z" fill="none" stroke="#2a1e34" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 40 L68 40" stroke="#2a1e34" stroke-width="5" stroke-linecap="round"/>
+  <rect x="40" y="22" width="20" height="16" fill="#ffd166" stroke="#2a1e34" stroke-width="3.5"/>
+  <path d="M50 22 L50 38" stroke="#c8962a" stroke-width="2"/>
+  <path d="M36 23 L50 8 L64 23 Z" fill="url(#stripe)" stroke="#2a1e34" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="45" y="80" width="10" height="14" rx="4" fill="#3a3042"/>
+  <path d="M10 94 L90 94" stroke="#2a1e34" stroke-width="4" stroke-linecap="round"/>
+</svg>

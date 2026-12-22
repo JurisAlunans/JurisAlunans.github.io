@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes twitch-1_6{0%,88.75%{transform:none}94.375%{transform:rotate(calc(var(--a) * 1deg))}100%{transform:none}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9c4"/><stop offset="0.5" stop-color="#e0b478"/><stop offset="1" stop-color="#a87a44"/></linearGradient>
+  </defs>
+  <ellipse cx="52" cy="94" rx="30" ry="4.5" fill="#000" opacity="0.28"/>
+<path d="M66 72 L84 92 L92 88" fill="none" stroke="#5a3a1c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66 72 L84 92 L92 88" fill="none" stroke="#e8c08a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 78 L66 93" fill="none" stroke="#5a3a1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 80 L38 93" fill="none" stroke="#5a3a1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 76 L24 91" fill="none" stroke="#5a3a1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 66 C18 46 36 34 56 36 C78 38 88 54 84 70 C80 84 60 88 44 86 C28 85 18 80 18 66 Z" fill="url(#b)" stroke="#5a3a1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M46 37 Q52 58 46 86 M60 37 Q68 58 62 86 M73 43 Q80 60 75 80" fill="none" stroke="#a87844" stroke-width="2.2" opacity="0.8"/>
+  <g class="mv once" style="transform-origin:30px 46px;--a:14;animation-name:twitch-1_6;animation-duration:1.6s;animation-delay:-1.296s"><g>
+    <path d="M30 46 Q20 34 10 34 M36 42 Q30 28 22 22" fill="none" stroke="#5a3a1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g></g>
+  <g transform="translate(32 60)">
+    <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.335s"><g>
+      <ellipse cx="-8" cy="0" rx="6" ry="6.30" fill="#fff" stroke="#5a3a1c" stroke-width="2"/>
+      <ellipse cx="8" cy="0" rx="6" ry="6.30" fill="#fff" stroke="#5a3a1c" stroke-width="2"/>
+      <circle cx="-9.68" cy="0.90" r="3.00" fill="#1f1a26"/>
+      <circle cx="6.32" cy="0.90" r="3.00" fill="#1f1a26"/>
+    </g></g>
+    <path d="M-14.6 -9.6 L-2.0 -6.0 M14.6 -9.6 L2.0 -6.0" fill="none" stroke="#5a3a1c" stroke-width="2.7" stroke-linecap="round"/>
+    <path d="M-5.4 13.5 Q0 9.3 5.4 13.5" fill="none" stroke="#5a3a1c" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

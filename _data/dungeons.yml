@@ -1,0 +1,58 @@
+# The eight dungeons, as the game describes them (lib/run/model/dungeon.dart),
+# each in its first room (lib/style/dungeon_theme.dart) with one of its
+# bosses (lib/run/model/floor.dart).
+- name: The Cellar
+  region: The House
+  about: Mold, flies and rot under the kitchen. Where every fruit starts.
+  room: cellar
+  boss: mold_king
+  boss_name: The Mold King
+- name: The Freezer
+  region: The House
+  about: Frost bugs and frozen leftovers, deep in the cold.
+  twist: "Frozen solid: every monster has +1 armor, so small hits do less."
+  room: frost
+  boss: ice_queen
+  boss_name: The Ice Queen
+- name: The Greenhouse
+  region: The House
+  about: "Garden pests under the glass: aphids, snails and wasps."
+  twist: "Overgrown: bigger swarms, more monsters in every fight."
+  room: glasshouse
+  boss: flytrap
+  boss_name: The Venus Flytrap
+- name: The Compost Heap
+  region: The House
+  about: Maggots, slugs and rats in a steaming heap at the end of the garden.
+  twist: "Nothing goes to waste: every monster gets back up once, at half health."
+  room: peelings
+  boss: rat_king
+  boss_name: The Rat King
+- name: The Rotten Core
+  region: The House
+  about: Under everything, where the rot comes from. Pests from every dungeon guard its heart.
+  twist: "The rot remembers: pests from every dungeon, and old bosses."
+  room: heart_chamber
+  boss: rot_heart
+  boss_name: The Rot Heart
+- name: The Tide Pools
+  region: The Coast
+  about: Past the garden wall, where the stream meets the sea. The rot got here first.
+  twist: "Everything has a shell: the first hit on every monster is halved."
+  room: beach
+  boss: octopus
+  boss_name: The Octopus
+- name: The Shipwreck
+  region: The Coast
+  about: An old fruit ship on the rocks, its cargo long gone bad, its crew still aboard.
+  twist: "No shipmate forgotten: whenever a monster falls, the others hit 15% harder."
+  room: deck
+  boss: kraken
+  boss_name: The Kraken
+- name: The Lighthouse
+  region: The Coast
+  about: The light on the point still turns. Something else keeps it now.
+  twist: "Guiding light: every 6 seconds the beam sweeps by, and every monster heals 5% of its health."
+  room: lamp_room
+  boss: keepers_cat
+  boss_name: The Keeper's Cat

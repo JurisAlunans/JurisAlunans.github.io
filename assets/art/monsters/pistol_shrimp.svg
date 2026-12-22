@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffced7"/><stop offset="0.5" stop-color="#f389a4"/><stop offset="1" stop-color="#d04473"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3bb"/><stop offset="0.5" stop-color="#f7c868"/><stop offset="1" stop-color="#e0942e"/></linearGradient>
+  </defs>
+  <ellipse cx="54" cy="95" rx="32" ry="4.2" fill="#000" opacity="0.28"/>
+<path d="M78 54 Q92 60 92 76 Q92 88 80 90" fill="none" stroke="#5a1430" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 84 Q80 88 86 74 Q92 88 80 94 Q68 96 60 84 Z" fill="url(#b)" stroke="#5a1430" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M30 54 C40 40 64 38 76 50 C88 64 84 82 66 86 C54 88 50 80 54 74 C46 80 34 76 28 68 Z" fill="url(#b)" stroke="#5a1430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M56 42 Q62 56 56 74 M68 45 Q76 60 70 84 M44 46 Q48 58 44 74" fill="none" stroke="#a82a54" stroke-width="2.2" opacity="0.8"/>
+<path d="M44 76 L40 92 M54 80 L52 93 M64 86 L66 94" fill="none" stroke="#5a1430" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 48 Q22 26 8 18 M34 46 Q34 24 24 10" fill="none" stroke="#5a1430" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="mv sway" style="transform-origin:34px 70px;--a:6;animation-name:sway;animation-duration:0.785s;animation-delay:-1.429s"><g>
+    <path d="M36 70 Q24 74 18 66" fill="none" stroke="#5a1430" stroke-width="7" stroke-linecap="round"/>
+    <path d="M36 70 Q24 74 18 66" fill="none" stroke="#ff9ab0" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M24 68 C18 78 4 76 3 64 C2 52 12 46 20 50 L12 58 L24 60 Z" fill="url(#c)" stroke="#5a1430" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  </g></g>
+  <g transform="translate(36 54)">
+    <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.685s"><g>
+      <ellipse cx="-7" cy="0" rx="5.6" ry="5.88" fill="#fff" stroke="#5a1430" stroke-width="2"/>
+      <ellipse cx="7" cy="0" rx="5.6" ry="5.88" fill="#fff" stroke="#5a1430" stroke-width="2"/>
+      <circle cx="-8.57" cy="0.84" r="2.80" fill="#1f1a26"/>
+      <circle cx="5.43" cy="0.84" r="2.80" fill="#1f1a26"/>
+    </g></g>
+    <path d="M-13.2 -9.0 L-1.4 -5.6 M13.2 -9.0 L1.4 -5.6" fill="none" stroke="#5a1430" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-5.6 9.8 L5.6 9.8" fill="none" stroke="#5a1430" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>

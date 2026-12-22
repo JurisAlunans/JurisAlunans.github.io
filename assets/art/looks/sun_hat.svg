@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -26 52 34"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="look-sun-hat-straw" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#fbe7a8"/>
+      <stop offset="0.55" stop-color="#ecc56a"/>
+      <stop offset="1" stop-color="#c99a3c"/>
+    </linearGradient>
+  </defs>
+  <g transform="scale(1.35)">
+    <ellipse cx="0" cy="-2" rx="18" ry="4.5" fill="url(#look-sun-hat-straw)" stroke="#7a5a1c" stroke-width="2"/>
+    <ellipse cx="0" cy="-2" rx="14" ry="2.6" fill="none" stroke="#c99a3c" stroke-width="0.9" stroke-dasharray="1.6 1.2"/>
+    <path d="M-10 -3 C-10 -17 10 -17 10 -3 Z" fill="url(#look-sun-hat-straw)" stroke="#7a5a1c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-7.5 -9 C-3 -10.5 3 -10.5 7.5 -9" fill="none" stroke="#c99a3c" stroke-width="0.9" stroke-dasharray="1.6 1.2"/>
+    <path d="M-6 -13 C-2 -14 2 -14 6 -13" fill="none" stroke="#c99a3c" stroke-width="0.9" stroke-dasharray="1.6 1.2"/>
+    <path d="M-10 -6.5 C-5 -8 5 -8 10 -6.5 L10 -3.5 C5 -5 -5 -5 -10 -3.5 Z" fill="#e8414f" stroke="#6b1222" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M-7 -8 C-7 -12 -4 -14 -1 -14.5" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <g class="mv sway" style="transform-origin:8.1px -7.4px;--a:10;animation-name:sway;animation-duration:2.244s;animation-delay:-3.967s"><g>
+    <g transform="scale(1.35)">
+      <circle cx="6" cy="-8.6" r="2.2" fill="#ff8fb1" stroke="#a3365a" stroke-width="0.9"/>
+      <circle cx="9" cy="-6.4" r="2.2" fill="#ff8fb1" stroke="#a3365a" stroke-width="0.9"/>
+      <circle cx="7.9" cy="-2.8" r="2.2" fill="#ff8fb1" stroke="#a3365a" stroke-width="0.9"/>
+      <circle cx="4.1" cy="-2.8" r="2.2" fill="#ff8fb1" stroke="#a3365a" stroke-width="0.9"/>
+      <circle cx="3" cy="-6.4" r="2.2" fill="#ff8fb1" stroke="#a3365a" stroke-width="0.9"/>
+      <circle cx="6" cy="-5.5" r="1.8" fill="#ffd166" stroke="#a8730f" stroke-width="0.8"/>
+    </g>
+  </g></g>
+</svg>

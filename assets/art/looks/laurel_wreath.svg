@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -22 52 32"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes pulse{from{transform:scale(calc(1 - var(--a)))}to{transform:scale(calc(1 + var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="look-laurel-leaf" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#fff3a6"/>
+      <stop offset="0.5" stop-color="#f6c443"/>
+      <stop offset="1" stop-color="#c0841a"/>
+    </linearGradient>
+  </defs>
+  <g transform="scale(1.25)">
+    <g transform="translate(-13.8 -2.46) rotate(107.8)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(13.8 -2.46) rotate(252.2)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-10.8 -3.44) rotate(111.93)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(10.8 -3.44) rotate(248.07)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-7.8 -4.19) rotate(116.25)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(7.8 -4.19) rotate(243.75)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-4.8 -4.69) rotate(120.71)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(4.8 -4.69) rotate(239.29)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-2.1 -4.94) rotate(124.79)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(2.1 -4.94) rotate(235.21)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <path d="M-15 -2 Q0 -8 15 -2" fill="none" stroke="#6b4508" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-15 -2 Q0 -8 15 -2" fill="none" stroke="#b0761a" stroke-width="1.4" stroke-linecap="round"/>
+    <g transform="translate(-13.8 -2.46) rotate(31.8)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(13.8 -2.46) rotate(328.2)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-10.8 -3.44) rotate(35.93)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(10.8 -3.44) rotate(324.07)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-7.8 -4.19) rotate(40.25)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(7.8 -4.19) rotate(319.75)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-4.8 -4.69) rotate(44.71)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(4.8 -4.69) rotate(315.29)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-2.1 -4.94) rotate(48.79)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(2.1 -4.94) rotate(311.21)">
+      <path d="M0 0 Q3.2 -4.4 0 -9.6 Q-3.2 -4.4 0 0 Z" fill="url(#look-laurel-leaf)" stroke="#6b4508" stroke-width="0.9" stroke-linejoin="round"/>
+      <path d="M0 -1.4 L0 -7.6" fill="none" stroke="#b0761a" stroke-width="0.55" stroke-linecap="round"/>
+    </g>
+    <circle cx="-1.4" cy="-4.6" r="1.6" fill="#e8414f" stroke="#6b1222" stroke-width="0.7"/>
+    <circle cx="1.4" cy="-4.6" r="1.6" fill="#e8414f" stroke="#6b1222" stroke-width="0.7"/>
+    <circle cx="-1.9" cy="-5.1" r="0.5" fill="#fff" opacity="0.7"/>
+  </g>
+  <g class="mv pulse" style="transform-origin:-19px -15px;--a:0.45;animation-name:pulse;animation-duration:1.122s;animation-delay:-1.286s"><g>
+    <path d="M-19 -18.6 L-18.22 -15.78 L-15.4 -15 L-18.22 -14.22 L-19 -11.4 L-19.78 -14.22 L-22.6 -15 L-19.78 -15.78 Z" fill="#fff"/>
+  </g></g>
+</svg>

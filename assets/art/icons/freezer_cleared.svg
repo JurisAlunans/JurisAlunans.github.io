@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="cucumber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8f07a"/>
+      <stop offset="0.5" stop-color="#4f9a2a"/>
+      <stop offset="1" stop-color="#1f5a1a"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-28 50 56)">
+    <rect x="8" y="38" width="84" height="36" rx="18" fill="url(#cucumber)" stroke="#14401a" stroke-width="5"/>
+    <circle cx="20" cy="62" r="1.8" fill="#d8ffb0"/>
+    <circle cx="74" cy="64" r="1.8" fill="#d8ffb0"/>
+    <circle cx="82" cy="50" r="1.8" fill="#d8ffb0"/>
+    <circle cx="28" cy="48" r="1.8" fill="#d8ffb0"/>
+    <path d="M30 50 L70 50" stroke="#14101e" stroke-width="3"/>
+    <rect x="30" y="46" width="17" height="12" rx="5" fill="#1d1328" stroke="#14101e" stroke-width="2.5"/>
+    <rect x="53" y="46" width="17" height="12" rx="5" fill="#1d1328" stroke="#14101e" stroke-width="2.5"/>
+    <path d="M34 49 L39 49 M57 49 L62 49" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity="0.8"/>
+    <path d="M42 64 Q50 69 58 64" fill="none" stroke="#14101e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 46 C18 42 24 40 30 40" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <path d="M82 8 L82 32 M72 14 L92 26 M72 26 L92 14" fill="none" stroke="#24486a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M82 8 L82 32 M72 14 L92 26 M72 26 L92 14" fill="none" stroke="#dff8ff" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

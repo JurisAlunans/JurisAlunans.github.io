@@ -1,0 +1,35 @@
+# The store's screenshots (the game's store/screenshots/raw), with their
+# captions (tool/generate_store_assets_test.dart) and alt texts
+# (docs/store-listing.md).
+- name: 1-battle
+  bold: Battles play themselves.
+  rest: Your build decides who wins.
+  alt: An orange, a carrot and a ginger root fight a Venus flytrap, a snail and a wasp in a leafy greenhouse.
+- name: 2-combo
+  bold: "Level up:"
+  rest: pick 1 of 3 upgrades, and find combos.
+  alt: After beating a boss, a crowned apple levels up. Three upgrade cards, one of them a combo.
+- name: 3-map
+  bold: Choose your path
+  rest: down to the boss.
+  alt: "A dungeon floor's map: branching paths of fights, treasure, shops, campfires and a boss."
+- name: 4-fruits
+  bold: Twelve fruits,
+  rest: each with a trick of its own.
+  alt: "Choosing a fruit: twelve fruits in a grid, and the crowned apple in the spotlight with its trick, Crunch, and its stats."
+- name: 5-dungeons
+  bold: Eight dungeons,
+  rest: each with a twist.
+  alt: "Choosing a dungeon on the Coast's map: the Tide Pools, the Shipwreck and the Lighthouse, each with a twist."
+- name: 6-build
+  bold: "Build your fruit:"
+  rest: upgrades and allies.
+  alt: "An orange's build: its stats, its upgrades, and its party of a carrot and a ginger root in front and back rows."
+- name: 7-shop
+  bold: Spend your gold
+  rest: on relics, allies and snacks.
+  alt: "A squirrel's shop in the Compost Heap: two relics, an ally to hire, a skill, healing and a snack."
+- name: 8-wardrobe
+  bold: Win crowns, ribbons
+  rest: and skins to wear.
+  alt: "An apple's wardrobe: a golden crown and a frosted skin, with a midnight skin to choose."

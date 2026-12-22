@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes wobble{from{transform:scale(calc(1 + var(--a)),calc(1 - var(--a)))}to{transform:scale(calc(1 - var(--a)),calc(1 + var(--a)))}}@keyframes rise{0%{transform:translateY(0) scale(0)}50%{transform:translateY(calc(var(--a) * -0.5px)) scale(1)}100%{transform:translateY(calc(var(--a) * -1px)) scale(0)}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb347"/>
+      <stop offset="1" stop-color="#e8452c"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6c2"/>
+      <stop offset="1" stop-color="#ffd23f"/>
+    </linearGradient>
+  </defs>
+  <path d="M17 88 L83 68" fill="none" stroke="#3f2414" stroke-width="17" stroke-linecap="round"/>
+  <path d="M17 88 L83 68" fill="none" stroke="#9a5f35" stroke-width="8" stroke-linecap="round"/>
+  <path d="M17 68 L83 88" fill="none" stroke="#3f2414" stroke-width="17" stroke-linecap="round"/>
+  <path d="M17 68 L83 88" fill="none" stroke="#b5733f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="83" cy="88" r="5" fill="#e8b47a" stroke="#3f2414" stroke-width="3"/>
+  <circle cx="17" cy="88" r="5" fill="#e8b47a" stroke="#3f2414" stroke-width="3"/>
+  <g class="mv sway" style="transform-origin:50px 78px;--a:4;animation-name:sway;animation-duration:0.683s;animation-delay:-0.863s"><g>
+    <g class="mv wobble" style="transform-origin:50px 78px;--a:0.07;animation-name:wobble;animation-duration:0.331s;animation-delay:-0.418s"><g>
+      <path d="M50 6 C58 20 76 30 75 52 C74 68 63 78 50 78 C37 78 26 68 26 53 C26 41 33 35 36 25 C40 33 42 37 46 39 C44 27 46 17 50 6 Z" fill="url(#flame)" stroke="#7a1e0a" stroke-width="5" stroke-linejoin="round"/>
+      <g class="mv wobble" style="transform-origin:50px 74px;--a:0.1;animation-name:wobble;animation-duration:0.242s;animation-delay:-0.305s"><g>
+        <path d="M51 36 C56 46 64 51 63 61 C62 70 57 74 50 74 C43 74 38 70 38 62 C38 55 43 52 45 46 C47 50 49 51 50 52 C49 46 49 41 51 36 Z" fill="url(#core)"/>
+      </g></g>
+    </g></g>
+  </g></g>
+  <g class="mv rise" style="transform-origin:44px 26px;--a:24;animation-name:rise;animation-duration:1.613s;animation-delay:-1.019s"><g>
+    <circle cx="44" cy="26" r="2.6" fill="#ffd23f" stroke="#7a1e0a" stroke-width="1.4"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:57px 22px;--a:28;animation-name:rise;animation-duration:2.128s;animation-delay:-1.345s"><g>
+    <circle cx="57" cy="22" r="2.2" fill="#ffb347" stroke="#7a1e0a" stroke-width="1.4"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:50px 14px;--a:20;animation-name:rise;animation-duration:1.266s;animation-delay:-0.8s"><g>
+    <circle cx="50" cy="14" r="1.9" fill="#fff6c2" stroke="#7a1e0a" stroke-width="1.2"/>
+  </g></g>
+</svg>

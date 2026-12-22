@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="0.5" stop-color="#f4ecd4"/><stop offset="1" stop-color="#b8ac8a"/></linearGradient>
+  </defs>
+  <ellipse cx="50" cy="94" rx="30" ry="3.6" fill="#000" opacity="0.28"/>
+  <g class="mv sway" style="transform-origin:66px 56px;--a:9;animation-name:sway;animation-duration:0.524s;animation-delay:-0.683s"><g>
+    <path d="M64 56 L92 56 M72 44 L72 68 M80 47 L80 65" fill="none" stroke="#3a3428" stroke-width="7" stroke-linecap="round"/>
+    <path d="M64 56 L92 56 M72 44 L72 68 M80 47 L80 65" fill="none" stroke="#f4ecd4" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M88 56 L99 42 L96 56 L99 70 Z" fill="url(#b)" stroke="#3a3428" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g></g>
+  <path d="M6 58 C10 40 26 30 44 34 C58 36 66 46 66 56 C66 68 56 78 42 78 C28 80 12 74 6 58 Z" fill="url(#b)" stroke="#3a3428" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M8 60 Q22 66 40 64" fill="none" stroke="#3a3428" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M13 61 L15 66 L18 62 L20 67 L24 63 L26 68 L30 64 L32 68 L36 64" fill="none" stroke="#3a3428" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M50 42 Q58 48 58 58 Q58 66 52 70" fill="none" stroke="#a89c7c" stroke-width="2.4"/>
+  <g><g class="mv once" style="transform-origin:32px 50px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.082s"><g><circle cx="32" cy="50" r="8" fill="#241e18"/><circle cx="30" cy="51" r="3" fill="#7af0c8"/></g></g></g>
+</svg>

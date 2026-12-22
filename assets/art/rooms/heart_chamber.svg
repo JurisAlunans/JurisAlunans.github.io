@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes pulse{from{transform:scale(calc(1 - var(--a)))}to{transform:scale(calc(1 + var(--a)))}}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes rise{0%{transform:translateY(0) scale(0)}50%{transform:translateY(calc(var(--a) * -0.5px)) scale(1)}100%{transform:translateY(calc(var(--a) * -1px)) scale(0)}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="fleshWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24101d"/>
+      <stop offset="0.6" stop-color="#3e1830"/>
+      <stop offset="1" stop-color="#55203d"/>
+    </linearGradient>
+    <radialGradient id="poolGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#b8e05a" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#b8e05a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="veinGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#b8e05a" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#b8e05a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="footGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0306a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c0306a" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="ceiling" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="contact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="stage" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff9ac0" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ff9ac0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.55" r="0.72">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.65"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="120" fill="url(#fleshWall)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 120 C120 96 100 84 124 64 C140 50 128 34 150 20" stroke="#b8e05a" stroke-width="6" opacity="0.18"/>
+    <path d="M110 120 C120 96 100 84 124 64 C140 50 128 34 150 20" stroke="#c9f06a" stroke-width="2" opacity="0.6"/>
+    <path d="M124 64 C150 66 166 54 190 60" stroke="#c9f06a" stroke-width="1.5" opacity="0.45"/>
+    <path d="M330 120 C326 100 344 90 336 70" stroke="#b8e05a" stroke-width="6" opacity="0.15"/>
+    <path d="M330 120 C326 100 344 90 336 70" stroke="#c9f06a" stroke-width="2" opacity="0.5"/>
+    <path d="M500 120 C512 98 494 82 520 62 C536 50 526 32 548 14" stroke="#b8e05a" stroke-width="6" opacity="0.18"/>
+    <path d="M500 120 C512 98 494 82 520 62 C536 50 526 32 548 14" stroke="#c9f06a" stroke-width="2" opacity="0.6"/>
+    <path d="M520 62 C496 58 480 66 460 58" stroke="#c9f06a" stroke-width="1.5" opacity="0.45"/>
+  </g>
+  <g fill="#4f7d2c" opacity="0.75">
+    <ellipse cx="30" cy="118" rx="26" ry="8"/>
+    <ellipse cx="220" cy="119" rx="20" ry="6"/>
+    <ellipse cx="400" cy="118" rx="24" ry="7"/>
+    <ellipse cx="610" cy="118" rx="22" ry="7"/>
+  </g>
+  <g fill="#a6d264" opacity="0.5">
+    <circle cx="22" cy="114" r="3"/>
+    <circle cx="40" cy="116" r="2"/>
+    <circle cx="396" cy="114" r="2.5"/>
+    <circle cx="616" cy="115" r="2.2"/>
+  </g>
+  <rect y="120" width="640" height="10" fill="#3a1528"/>
+  <rect y="120" width="640" height="2" fill="#c0306a" opacity="0.4"/>
+  <rect y="130" width="640" height="230" fill="#1e0e19"/>
+  <g fill="#2a1422" opacity="0.8">
+    <ellipse cx="90" cy="320" rx="70" ry="14"/>
+    <ellipse cx="560" cy="330" rx="80" ry="16"/>
+    <ellipse cx="330" cy="160" rx="60" ry="8"/>
+  </g>
+  <ellipse cx="330" cy="330" rx="46" ry="11" fill="#46661f"/>
+  <ellipse cx="323" cy="326" rx="28" ry="4" fill="#c9f06a" opacity="0.24"/>
+  <rect y="70" width="640" height="60" fill="url(#footGlow)"/>
+  <rect width="640" height="50" fill="url(#ceiling)"/>
+  <rect y="130" width="640" height="34" fill="url(#contact)"/>
+  <ellipse cx="320" cy="235" rx="300" ry="105" fill="url(#stage)"/>
+  <rect width="640" height="360" fill="url(#vignette)"/>
+  <g class="mv pulse" style="transform-origin:320px 120px;--a:0.012;animation-name:pulse;animation-duration:1.208s;animation-delay:-0.254s"><g>
+    <path d="M0 0 H640 V18 C600 30 560 10 520 24 C470 40 430 14 380 26 C330 38 300 12 250 24 C200 36 160 12 110 26 C70 36 30 16 0 26 Z" fill="#1a0a14" opacity="0.8"/>
+    <g fill="#4a1c36">
+      <ellipse cx="70" cy="70" rx="38" ry="20" opacity="0.7"/>
+      <ellipse cx="250" cy="82" rx="30" ry="16" opacity="0.7"/>
+      <ellipse cx="430" cy="66" rx="42" ry="22" opacity="0.7"/>
+      <ellipse cx="590" cy="88" rx="34" ry="17" opacity="0.7"/>
+    </g>
+    <g fill="#ffffff">
+      <ellipse cx="60" cy="62" rx="20" ry="7" opacity="0.05"/>
+      <ellipse cx="420" cy="58" rx="22" ry="8" opacity="0.05"/>
+    </g>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:150px 70px;--a:0.1;animation-name:pulse;animation-duration:1.208s;animation-delay:-0.254s"><g>
+    <ellipse cx="150" cy="70" rx="90" ry="40" fill="url(#veinGlow)"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:520px 60px;--a:0.1;animation-name:pulse;animation-duration:1.208s;animation-delay:-0.408s"><g>
+    <ellipse cx="520" cy="60" rx="90" ry="40" fill="url(#veinGlow)"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:330px 330px;--a:0.08;animation-name:pulse;animation-duration:1.208s;animation-delay:-0.254s"><g>
+    <ellipse cx="330" cy="330" rx="95" ry="32" fill="url(#poolGlow)"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:314px 330px;--a:0.9;animation-name:pulse;animation-duration:1.047s;animation-delay:-0.22s"><g>
+    <circle cx="314" cy="329" r="3.2" fill="#97bd48" stroke="#33501a" stroke-width="1"/>
+  </g></g>
+  <g class="mv pulse" style="transform-origin:346px 330px;--a:0.9;animation-name:pulse;animation-duration:1.047s;animation-delay:-0.887s"><g>
+    <circle cx="346" cy="329" r="3.2" fill="#97bd48" stroke="#33501a" stroke-width="1"/>
+  </g></g>
+  <g class="mv sway" style="transform-origin:40px 0px;--a:3;animation-name:sway;animation-duration:3.491s;animation-delay:-0.733s"><g>
+    <path d="M40 0 C44 20 34 34 40 54" fill="none" stroke="#1a0a14" stroke-width="9" stroke-linecap="round"/>
+    <path d="M40 0 C44 20 34 34 40 54" fill="none" stroke="#5a2a5e" stroke-width="5" stroke-linecap="round"/>
+  </g></g>
+  <g class="mv sway" style="transform-origin:290px 0px;--a:3;animation-name:sway;animation-duration:3.927s;animation-delay:-2.325s"><g>
+    <path d="M290 0 C286 16 296 28 290 42" fill="none" stroke="#1a0a14" stroke-width="8" stroke-linecap="round"/>
+    <path d="M290 0 C286 16 296 28 290 42" fill="none" stroke="#6a2a50" stroke-width="4" stroke-linecap="round"/>
+  </g></g>
+  <g class="mv sway" style="transform-origin:610px 0px;--a:3;animation-name:sway;animation-duration:3.696s;animation-delay:-3.247s"><g>
+    <path d="M610 0 C606 22 616 36 608 60" fill="none" stroke="#1a0a14" stroke-width="9" stroke-linecap="round"/>
+    <path d="M610 0 C606 22 616 36 608 60" fill="none" stroke="#5a2a5e" stroke-width="5" stroke-linecap="round"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:70px 200px;--a:110;animation-name:rise;animation-duration:5.556s;animation-delay:-1.139s"><g>
+    <circle cx="70" cy="200" r="2.2" fill="#a6d264" opacity="0.7"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:210px 300px;--a:120;animation-name:rise;animation-duration:5s;animation-delay:-2.775s"><g>
+    <circle cx="210" cy="300" r="1.8" fill="#a6d264" opacity="0.7"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:330px 250px;--a:110;animation-name:rise;animation-duration:6.25s;animation-delay:-5.031s"><g>
+    <circle cx="330" cy="250" r="2.4" fill="#a6d264" opacity="0.7"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:470px 310px;--a:120;animation-name:rise;animation-duration:4.762s;animation-delay:-1.929s"><g>
+    <circle cx="470" cy="310" r="1.8" fill="#a6d264" opacity="0.7"/>
+  </g></g>
+  <g class="mv rise" style="transform-origin:600px 220px;--a:100;animation-name:rise;animation-duration:5.882s;animation-delay:-5.618s"><g>
+    <circle cx="600" cy="220" r="2.2" fill="#a6d264" opacity="0.7"/>
+  </g></g>
+</svg>

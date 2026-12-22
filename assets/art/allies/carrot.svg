@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <linearGradient id="root" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffbe6b"/>
+      <stop offset="0.5" stop-color="#f28a1e"/>
+      <stop offset="1" stop-color="#b4560a"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9be67f"/>
+      <stop offset="1" stop-color="#3d9a47"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="50" cy="92" rx="18" ry="4.5" fill="#000" opacity="0.28"/>
+  <g class="mv sway" style="transform-origin:50px 30px;--a:6;animation-name:sway;animation-duration:1.208s;animation-delay:-1.931s"><g>
+    <path d="M50 30 C44 22 38 14 40 6 C46 10 49 18 50 30 Z M50 30 C50 20 52 10 58 4 C61 12 56 22 50 30 Z M50 30 C55 22 63 16 70 16 C67 24 58 28 50 30 Z M50 30 C45 25 36 22 30 24 C34 30 43 31 50 30 Z" fill="url(#leaf)" stroke="#2a6431" stroke-width="2.3" stroke-linejoin="round"/>
+  </g></g>
+  <path d="M30 32 C36 27 64 27 70 32 C71 40 66 56 58 74 C55 81 52 88 50 90 C48 88 45 81 42 74 C34 56 29 40 30 32 Z" fill="url(#root)" stroke="#6b3104" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M37 52 L44 53 M58 60 L64 59 M41 68 L47 69 M55 77 L58 76.5 M61 43 L67 42" fill="none" stroke="#9c4a08" stroke-width="2" stroke-linecap="round"/>
+  <path d="M35 36 C36 44 39 52 43 60" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity="0.35"/>
+  <g transform="translate(50 42) scale(0.8)">
+    <ellipse cx="-16" cy="7" rx="4.6" ry="2.6" fill="#ff4d73" opacity="0.45"/>
+    <ellipse cx="16" cy="7" rx="4.6" ry="2.6" fill="#ff4d73" opacity="0.45"/>
+    <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-3.896s"><g>
+      <ellipse cx="-9" cy="0" rx="4.3" ry="5.5" fill="#2b1d2e"/>
+      <ellipse cx="9" cy="0" rx="4.3" ry="5.5" fill="#2b1d2e"/>
+      <circle cx="-10.4" cy="-2.1" r="1.8" fill="#fff"/>
+      <circle cx="7.6" cy="-2.1" r="1.8" fill="#fff"/>
+    </g></g>
+    <path d="M-4.5 6.5 Q0 9.5 4.5 6.5" fill="none" stroke="#2b1d2e" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-14 -9 L-5 -7.5 M14 -9 L5 -7.5" fill="none" stroke="#2b1d2e" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

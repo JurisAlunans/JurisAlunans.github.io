@@ -1,0 +1,42 @@
+# More ways to play, as the store listing tells them
+# (docs/store-listing.md), each on a card like the game's.
+- band: Rivals
+  color: "--pink"
+  icon: icons/friendly_rivalry
+  title: Fruit against fruit
+  text: Win a run for a ticket, then take one of three dealt fruits through all eight dungeons. Between the bosses, other players' fruits wait. Win 7 ribbons before 3 bruises.
+- band: The Deep
+  color: "--teal"
+  icon: icons/long_way_down
+  title: A dive with no bottom
+  text: Every dungeon, the Coast's too, in a new order every time. A new dive every week, the same for everyone. How far down can your fruit go?
+- band: Daily run
+  color: "--peach"
+  icon: icons/daily_win
+  title: One try a day
+  text: The same fruit, dungeon and map for everyone, for one day. How many days in a row can you win?
+- band: Full Course
+  color: "--crown"
+  icon: icons/clean_plate
+  title: One long run
+  text: One fruit, one build, down through every dungeon of the house, or of the Coast, in one long run.
+- band: Talent trees
+  color: "--green"
+  icon: icons/fertilizer
+  title: A tree for every fruit
+  text: Between runs, each fruit grows a tree of talents with the points it earns. At the tip of every branch, a keystone bends its rules, for a price.
+- band: Ripeness
+  color: "--rose"
+  icon: icons/ripeness_ten
+  title: For those who win too easily
+  text: Ripeness 1 to 10. Every level adds one new rule.
+- band: Wardrobe
+  color: "--lavender"
+  icon: looks/crown
+  title: Dress for the dungeon
+  text: Win a Prize Ribbon, a Golden Crown and new skins, and wear them on every run.
+- band: Achievements
+  color: "--sky"
+  icon: icons/all_monsters_met
+  title: 46 to earn
+  text: Your records, and a bestiary of every monster you've met. On Android, Google Play Games keeps them, with three leaderboards.

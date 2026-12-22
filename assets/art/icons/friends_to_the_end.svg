@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="carrot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb36a"/>
+      <stop offset="0.5" stop-color="#ff8a1e"/>
+      <stop offset="1" stop-color="#c45a0a"/>
+    </linearGradient>
+    <linearGradient id="banana" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6a0"/>
+      <stop offset="0.5" stop-color="#ffe03a"/>
+      <stop offset="1" stop-color="#c9a21d"/>
+    </linearGradient>
+  </defs>
+  <path d="M34 36 C30 26 24 22 18 22 C22 28 26 32 32 38 M38 34 C38 26 40 20 44 16 C46 24 44 30 40 36 M42 38 C48 32 54 30 58 32 C54 36 48 40 42 40" fill="#6fc35a" stroke="#1f4a1a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M22 44 C30 34 50 36 52 46 C50 62 38 82 30 93 C24 80 18 60 22 44 Z" fill="url(#carrot)" stroke="#6b3104" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M28 66 L34 67 M32 78 L37 78" stroke="#9c4a08" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="33" cy="52" r="2.4" fill="#2b1d2e"/>
+  <circle cx="42" cy="52" r="2.4" fill="#2b1d2e"/>
+  <path d="M34 58 Q37.5 61 41 58" fill="none" stroke="#2b1d2e" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M84 93 C66 88 52 70 54 46 C55 40 58 36 62 36 C66 38 66 42 64 46 C62 64 72 80 90 86 C90 90 88 93 84 93 Z" fill="url(#banana)" stroke="#6b520a" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M62 36 L64 30" stroke="#3a260e" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="61" cy="56" r="2.4" fill="#2b1d2e"/>
+  <circle cx="68" cy="60" r="2.4" fill="#2b1d2e"/>
+  <path d="M61 65 Q64 68 67.5 66.5" fill="none" stroke="#2b1d2e" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="28" cy="58" rx="3.5" ry="2" fill="#ff9a9a" opacity="0.6"/>
+  <ellipse cx="72" cy="66" rx="3.5" ry="2" fill="#ff9a9a" opacity="0.6"/>
+  <path d="M74 28 C66 23 63 19 63 15 C63 11 66 9 69 9 C71.5 9 73 11 74 13 C75 11 76.5 9 79 9 C82 9 85 11 85 15 C85 19 82 23 74 28 Z" fill="#ff6a8a" stroke="#7a1e3a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="68" cy="14" r="1.8" fill="#fff" opacity="0.8"/>
+</svg>

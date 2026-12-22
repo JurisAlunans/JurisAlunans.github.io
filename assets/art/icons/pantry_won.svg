@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4f0ff" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#9ec4dc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="jam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a6a"/>
+      <stop offset="1" stop-color="#9a1626"/>
+    </linearGradient>
+    <clipPath id="cloth">
+      <path d="M24 44 C24 34 36 30 50 30 C64 30 76 34 76 44 L78 55 L74 58 L70 55 L66 58 L62 55 L58 58 L54 55 L50 58 L46 55 L42 58 L38 55 L34 58 L30 55 L26 58 L22 55 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M28 52 L72 52 C78 52 80 56 80 62 L80 84 C80 90 76 94 70 94 L30 94 C24 94 20 90 20 84 L20 62 C20 56 22 52 28 52 Z" fill="url(#jam)" stroke="#2b2638" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M28 52 L72 52 C78 52 80 56 80 62 L80 84 C80 90 76 94 70 94 L30 94 C24 94 20 90 20 84 L20 62 C20 56 22 52 28 52 Z" fill="url(#jar)" opacity="0.35"/>
+  <path d="M27 62 L27 84" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <rect x="36" y="66" width="28" height="16" rx="3" fill="#fff6ec" stroke="#2b2638" stroke-width="2.5"/>
+  <path d="M42 74 Q50 69 58 74" fill="none" stroke="#e2343f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 44 C24 34 36 30 50 30 C64 30 76 34 76 44 L78 55 L74 58 L70 55 L66 58 L62 55 L58 58 L54 55 L50 58 L46 55 L42 58 L38 55 L34 58 L30 55 L26 58 L22 55 Z" fill="#fff6ec"/>
+  <g clip-path="url(#cloth)" fill="#e2343f" opacity="0.6">
+    <rect x="22" y="28" width="6" height="32"/>
+    <rect x="34" y="28" width="6" height="32"/>
+    <rect x="46" y="28" width="6" height="32"/>
+    <rect x="58" y="28" width="6" height="32"/>
+    <rect x="70" y="28" width="6" height="32"/>
+    <rect x="20" y="31" width="60" height="6"/>
+    <rect x="20" y="43" width="60" height="6"/>
+  </g>
+  <path d="M24 44 C24 34 36 30 50 30 C64 30 76 34 76 44 L78 55 L74 58 L70 55 L66 58 L62 55 L58 58 L54 55 L50 58 L46 55 L42 58 L38 55 L34 58 L30 55 L26 58 L22 55 Z" fill="none" stroke="#2b2638" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M23 50 C38 53 62 53 77 50" fill="none" stroke="#c99a5b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M36 26 L38 10 L45 18 L50 6 L55 18 L62 10 L64 26 Z" fill="#f6c443" stroke="#7a5a10" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="50" cy="20" r="2.6" fill="#e2343f"/>
+</svg>
