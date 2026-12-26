@@ -5,7 +5,7 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 22 December 2026*
+*Last updated: 24 December 2026*
 
 Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
@@ -17,11 +17,12 @@ holds, and the choices you have.
 The game remembers your run in progress, your settings, your records
 (wins, best floors, the last runs, the monsters you've met and what
 you've found), your achievements, which packs you bought, and a short
-note of the last errors in the game, if any (what went wrong, and where
-in the game's code). All of it stays **on your phone**. The game has no
-accounts and asks for no name or email: I never receive any of it,
-unless you send me a problem report (below). Its only server is for
-Rivals online, and what goes there is said below.
+note of the last errors in the game, if any (what went wrong, where in
+the game's code, and, on Android, how the game closed, as the phone
+remembers it, with where in the game you were). All of it stays **on your
+phone**. The game has no accounts and asks for no name or email: I never
+receive any of it, unless you send me a problem report (below). Its only
+server is for Rivals online, and what goes there is said below.
 
 Uninstalling the game (or, on Android, clearing its data in the phone's
 settings) deletes all of it. If your phone's backup is on (Android's, to
