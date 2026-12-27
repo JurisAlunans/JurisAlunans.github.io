@@ -21,7 +21,7 @@ The stores and AdMob point at these. Keep them where they are.
 ## What's where
 
 - `index.html`: the home page. Its texts are in `_data/`: the
-  screenshots' captions (`shots.yml`), the twelve fruits (`fruits.yml`),
+  screenshots' captions (`shots.yml`), the thirteen fruits (`fruits.yml`),
   the eight dungeons (`dungeons.yml`) and the other ways to play
   (`modes.yml`). They come from the game and its store listing: each file
   says where. Its last card, **Help and contact**, shows the email: the

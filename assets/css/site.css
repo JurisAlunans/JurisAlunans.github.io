@@ -1180,7 +1180,7 @@ p {
 
 .parade {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 64px));
+  grid-template-columns: repeat(13, minmax(0, 64px));
   justify-content: center;
   gap: clamp(2px, 0.8vw, 10px);
   margin: 40px auto 0;
@@ -1198,9 +1198,15 @@ p {
 }
 
 @media (max-width: 560px) {
+  /* Seven, and six in the middle under them. */
   .parade {
-    grid-template-columns: repeat(6, minmax(0, 52px));
-    row-gap: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 4px;
+  }
+
+  .parade img {
+    width: min(52px, calc((100% - 24px) / 7));
   }
 }
 

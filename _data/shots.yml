@@ -1,35 +1,35 @@
 # The store's screenshots (the game's store/screenshots/raw), with their
-# captions (tool/generate_store_assets_test.dart) and alt texts
+# captions (tool/store/store_frame.dart, storeWords) and alt texts
 # (docs/store-listing.md).
 - name: 1-battle
-  bold: Battles play themselves.
-  rest: Your build decides who wins.
-  alt: An orange, a carrot and a ginger root fight a Venus flytrap, a snail and a wasp in a leafy greenhouse.
+  bold: Build a fruit.
+  rest: Watch it fight!
+  alt: An orange juggles five small oranges, with a carrot and a ginger root, and hits a snowman boss in a frosty cellar.
 - name: 2-combo
-  bold: "Level up:"
-  rest: pick 1 of 3 upgrades, and find combos.
-  alt: After beating a boss, a crowned apple levels up. Three upgrade cards, one of them a combo.
+  bold: Pick 1 of 3.
+  rest: Find combos!
+  alt: "A crowned apple levels up: three upgrade cards, the first of them a combo, Feeding Frenzy."
 - name: 3-map
   bold: Choose your path
-  rest: down to the boss.
-  alt: "A dungeon floor's map: branching paths of fights, treasure, shops, campfires and a boss."
+  rest: to the boss.
+  alt: "A dungeon floor's map: an orange chooses between an elite, an event and a hedgehog's quest on the way to the boss."
 - name: 4-fruits
-  bold: Twelve fruits,
-  rest: each with a trick of its own.
-  alt: "Choosing a fruit: twelve fruits in a grid, and the crowned apple in the spotlight with its trick, Crunch, and its stats."
+  bold: 13 fruits,
+  rest: 4 builds each.
+  alt: "Choosing a fruit: thirteen fruits in a grid, and the crowned apple in the spotlight with its trick, Crunch, and its stats."
 - name: 5-dungeons
-  bold: Eight dungeons,
+  bold: 8 dungeons,
   rest: each with a twist.
   alt: "Choosing a dungeon on the Coast's map: the Tide Pools, the Shipwreck and the Lighthouse, each with a twist."
-- name: 6-build
-  bold: "Build your fruit:"
-  rest: upgrades and allies.
-  alt: "An orange's build: its stats, its upgrades, and its party of a carrot and a ginger root in front and back rows."
+- name: 6-rivals
+  bold: "Rivals:"
+  rest: fruit against fruit.
+  alt: "A bout of Rivals: a crowned apple, a carrot and a ginger root against a player's lemon in sunglasses, its chili and its pumpkin."
 - name: 7-shop
-  bold: Spend your gold
-  rest: on relics, allies and snacks.
-  alt: "A squirrel's shop in the Compost Heap: two relics, an ally to hire, a skill, healing and a snack."
+  bold: Relics, allies
+  rest: and snacks.
+  alt: "A squirrel's shop in the Compost Heap: two relics, a pumpkin to hire, a skill, healing and a snack, with their prices."
 - name: 8-wardrobe
-  bold: Win crowns, ribbons
-  rest: and skins to wear.
-  alt: "An apple's wardrobe: a golden crown and a frosted skin, with a midnight skin to choose."
+  bold: Dress up
+  rest: your fruit.
+  alt: "An apple's wardrobe: a golden crown and a frosted skin, with other skins to choose."

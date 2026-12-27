@@ -24,6 +24,7 @@
     banana: 'Banana',
     grapes: 'Grapes',
     strawberry: 'Strawberry',
+    pineapple: 'Pineapple',
   };
   const app = 'com.jurisalunans.fruitdungeon';
 

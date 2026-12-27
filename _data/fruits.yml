@@ -1,4 +1,4 @@
-# The twelve fruits, as the game describes them (lib/run/model/fruit.dart:
+# The thirteen fruits, as the game describes them (lib/run/model/fruit.dart:
 # each fruit's description and its signature's title and summary), and how
 # each opens (lib/achievements/achievement.dart).
 - id: apple
@@ -64,3 +64,8 @@
   about: Fresh from the patch. Its first hit on every monster lands twice as hard.
   trick: Fresh-Picked
   does: Its first hit on each monster does double.
+- id: pineapple
+  name: Pineapple
+  about: Spiky outside, sweet inside. Its juice softens monsters up for the whole party.
+  trick: Tenderize
+  does: Every hit softens a monster up.

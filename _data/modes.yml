@@ -4,7 +4,7 @@
   color: "--pink"
   icon: icons/friendly_rivalry
   title: Fruit against fruit
-  text: Win a run for a ticket, then take one of three dealt fruits through all eight dungeons. Between the bosses, other players' fruits wait. Win 7 ribbons before 3 bruises.
+  text: "Win a run for a ticket, then take one of three dealt fruits through eight rounds, with a boss in each. Two rivals wait at its end, real players' builds or bots': pick one. Win 7 ribbons before 3 bruises."
 - band: The Deep
   color: "--teal"
   icon: icons/long_way_down
@@ -38,5 +38,5 @@
 - band: Achievements
   color: "--sky"
   icon: icons/all_monsters_met
-  title: 46 to earn
+  title: 47 to earn
   text: Your records, and a bestiary of every monster you've met. On Android, Google Play Games keeps them, with three leaderboards.

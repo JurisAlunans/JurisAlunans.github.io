@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.mv{transform-box:view-box;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}.mv.once,.mv.spin,.mv.rise{animation-direction:normal;animation-timing-function:linear}@keyframes sway{from{transform:rotate(calc(var(--a) * -1deg))}to{transform:rotate(calc(var(--a) * 1deg))}}@keyframes blink-3_5{0%,96%{transform:none}96.01%,100%{transform:scaleY(calc(1 - var(--a)))}}@media (prefers-reduced-motion:reduce){.mv{animation:none!important}}</style>
+  <defs>
+    <radialGradient id="skin" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="0.5" stop-color="#f4b73a"/>
+      <stop offset="1" stop-color="#b8701c"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fe07a"/>
+      <stop offset="1" stop-color="#3a8f3f"/>
+    </linearGradient>
+    <linearGradient id="leafBack" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fae54"/>
+      <stop offset="1" stop-color="#2a6a30"/>
+    </linearGradient>
+    <clipPath id="body">
+      <ellipse cx="50" cy="62" rx="27" ry="29"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="50" cy="91" rx="27" ry="5.5" fill="#000" opacity="0.28"/>
+  <g class="mv sway" style="transform-origin:50px 42px;--a:4;animation-name:sway;animation-duration:1.309s;animation-delay:-0.332s"><g>
+    <path d="M50 42 C45.4 32.7 47.5 19.7 50 11 C52.5 19.7 54.6 32.7 50 42 Z" transform="rotate(-52 50 42)" fill="url(#leafBack)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.4 32.7 47.5 19.7 50 11 C52.5 19.7 54.6 32.7 50 42 Z" transform="rotate(52 50 42)" fill="url(#leafBack)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.4 31.5 47.5 16.8 50 7 C52.5 16.8 54.6 31.5 50 42 Z" transform="rotate(-20 50 42)" fill="url(#leafBack)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.4 31.5 47.5 16.8 50 7 C52.5 16.8 54.6 31.5 50 42 Z" transform="rotate(20 50 42)" fill="url(#leafBack)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.8 35.4 47.7 26.2 50 20 C52.3 26.2 54.2 35.4 50 42 Z" transform="rotate(-74 50 42)" fill="url(#leaf)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.8 35.4 47.7 26.2 50 20 C52.3 26.2 54.2 35.4 50 42 Z" transform="rotate(74 50 42)" fill="url(#leaf)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.2 33.3 47.4 21.1 50 13 C52.6 21.1 54.8 33.3 50 42 Z" transform="rotate(-36 50 42)" fill="url(#leaf)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C45.2 33.3 47.4 21.1 50 13 C52.6 21.1 54.8 33.3 50 42 Z" transform="rotate(36 50 42)" fill="url(#leaf)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+    <path d="M50 42 C44.8 30.3 47.1 13.9 50 3 C52.9 13.9 55.2 30.3 50 42 Z" fill="url(#leaf)" stroke="#1d4a1e" stroke-width="2.3" stroke-linejoin="round"/>
+  </g></g>
+  <ellipse cx="50" cy="62" rx="27" ry="29" fill="url(#skin)"/>
+  <path clip-path="url(#body)" d="M-60 32 L-10.8 96 M-50 32 L-0.8 96 M-40 32 L9.2 96 M-30 32 L19.2 96 M-20 32 L29.2 96 M-10 32 L39.2 96 M0 32 L49.2 96 M10 32 L59.2 96 M20 32 L69.2 96 M30 32 L79.2 96 M40 32 L89.2 96 M50 32 L99.2 96 M60 32 L109.2 96 M70 32 L119.2 96 M80 32 L129.2 96 M90 32 L139.2 96 M100 32 L149.2 96 M0 32 L-49.2 96 M10 32 L-39.2 96 M20 32 L-29.2 96 M30 32 L-19.2 96 M40 32 L-9.2 96 M50 32 L0.8 96 M60 32 L10.8 96 M70 32 L20.8 96 M80 32 L30.8 96 M90 32 L40.8 96 M100 32 L50.8 96 M110 32 L60.8 96 M120 32 L70.8 96 M130 32 L80.8 96 M140 32 L90.8 96 M150 32 L100.8 96 M160 32 L110.8 96" fill="none" stroke="#b9761f" stroke-width="1.5" stroke-linecap="round"/>
+  <g fill="none" stroke="#7a4410" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43.4 84.9 L45 82.7 L46.6 84.9"/>
+    <path d="M53.4 84.9 L55 82.7 L56.6 84.9"/>
+    <path d="M33.4 45.9 L35 43.7 L36.6 45.9"/>
+    <path d="M43.4 45.9 L45 43.7 L46.6 45.9"/>
+    <path d="M48.4 39.4 L50 37.2 L51.6 39.4"/>
+    <path d="M53.4 45.9 L55 43.7 L56.6 45.9"/>
+    <path d="M63.4 45.9 L65 43.7 L66.6 45.9"/>
+  </g>
+  <ellipse cx="50" cy="62" rx="27" ry="29" fill="none" stroke="#6b3b0c" stroke-width="3"/>
+  <ellipse cx="33" cy="49" rx="4.5" ry="9" transform="rotate(24 33 49)" fill="#fff" opacity="0.3"/>
+  <circle cx="31" cy="46" r="2.4" fill="#fff" opacity="0.85"/>
+  <g transform="translate(50 63)">
+    <ellipse cx="-15" cy="7" rx="4.4" ry="2.5" fill="#ff7f50" opacity="0.5"/>
+    <ellipse cx="15" cy="7" rx="4.4" ry="2.5" fill="#ff7f50" opacity="0.5"/>
+    <g class="mv once" style="transform-origin:0px 0px;--a:0.9;animation-name:blink-3_5;animation-duration:3.5s;animation-delay:-1.545s"><g>
+      <ellipse cx="-8.5" cy="0" rx="4.2" ry="5.4" fill="#3b1f0a"/>
+      <ellipse cx="8.5" cy="0" rx="4.2" ry="5.4" fill="#3b1f0a"/>
+      <circle cx="-9.9" cy="-2.1" r="1.8" fill="#fff"/>
+      <circle cx="7.1" cy="-2.1" r="1.8" fill="#fff"/>
+      <circle cx="-7.4" cy="1.9" r="0.85" fill="#fff"/>
+      <circle cx="9.6" cy="1.9" r="0.85" fill="#fff"/>
+    </g></g>
+    <path d="M-4.5 6.5 Q0 10.5 4.5 6.5" fill="none" stroke="#3b1f0a" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>
