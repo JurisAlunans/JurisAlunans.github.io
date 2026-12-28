@@ -5,7 +5,7 @@ permalink: /fruit-dungeon/privacy/
 
 # Fruit Dungeon: privacy policy
 
-*Last updated: 24 December 2026*
+*Last updated: 28 December 2026*
 
 Fruit Dungeon is a game for Android phones and iPhones, made by Mārcis Čaupjonoks
 ("I" below). This page says what the game keeps, what its ads collect,
@@ -120,10 +120,11 @@ online** is on (it is, unless you turn it off), the game sends to its
 server, after each bout in Rivals:
 
 - your fruit's **build** as it came to that bout: which fruit, its level,
-  its fighting numbers, upgrades, relics and allies, where each stands,
-  and what it wears;
-- **the bout**: which round of the run, the rival's fruit, how it ended,
-  and which version of the game you have;
+  its fighting numbers, upgrades, relics, allies and what its tree has
+  grown, where each stands, and what it wears;
+- **the bout**: which round of the run, the rival's fruit and which build
+  it was, how it ended, a random number for this bout (so it's counted
+  once), and which version of the game you have;
 - **your player number**: a random number the game made on your phone,
   so that your own builds are never your rivals, and so the game can
   tell you how they did against others.
@@ -140,15 +141,15 @@ under its own privacy policy: <https://www.cloudflare.com/privacypolicy/>.
 Like any server, it sees your IP address to answer the game; I don't
 keep it. Your builds are kept for 120 days; the bouts for 400 days, to
 see which fruits win too often (once your builds are gone, nothing ties
-those bouts to you); the count of how your builds did, while you keep
-playing.
+those bouts to you); the count of how your builds did, for 400 days
+after your last bout.
 
 Turn it off in **Settings → Rivals online**: the game sends nothing more,
 asks the server to delete your builds and your count, and forgets your
 player number (turned on again, you start anew, with a new one). Rivals
 then plays against the game's own rivals only. Uninstalling the game
 without turning it off leaves your builds on the server until they're
-deleted, 120 days later.
+deleted, 120 days later, and your count 400 days after your last bout.
 
 ## Challenging a friend
 
